@@ -12,6 +12,10 @@ indicator("India FnO Badge + RS", shorttitle = "FnO RS", overlay = true, dynamic
 // in the window, or it has no price history. Ranking data is computed weekly by a GitHub job and
 // written into this script (Pine cannot download data). It turns amber when older than the limit below.
 //
+// NEW ENTRANTS TABLE (new, toggle in settings)
+// Lists F&O stocks whose 3M RS rose to a level you choose (default 75) from below a level you choose last week
+// (default also 75; lower it, for example to 40, to list only big jumps). Weekly data, so it changes once a week.
+//
 // SECTOR TABLE (new, toggle in settings)
 // Sector RS = equal-weight average 3M return of the sector's ranked stocks, percentile 1-99 across sectors.
 // PINE SCREENER: the script outputs plots (RS now, RS last week, RS change, sector RS now/last week/change)
@@ -125,6 +129,24 @@ int trendThresholdInput = input.int(10, "RS trend: min weekly change (points)", 
 int staleDaysInput = input.int(9, "Mark RS data stale after (days)", minval = 1, maxval = 60, group = "RS", tooltip = "The ranking is refreshed weekly. Older than this and the RS turns amber.")
 
 
+bool showEntrantsInput = input.bool(true, "Show new-entrants table", group = "New entrants", tooltip = "Lists every F&O stock whose 3M RS has just risen to the level below, from a lower level last week. Uses the weekly data, so it changes once a week.")
+int entrantsMinInput = input.int(75, "RS now at or above", minval = 1, maxval = 99, group = "New entrants")
+int entrantsFromInput = input.int(75, "...and RS last week below", minval = 2, maxval = 100, group = "New entrants", tooltip = "75 (same as the box above) = any stock that crossed the line this week. Lower it (for example 40) to list only big jumps, such as a stock that was at 40 or less and is now above 75. A stock with no RS last week is not listed.")
+string entrantsCornerInput = input.string("Middle left", "New-entrants table corner", options = ["Top right", "Top left", "Middle right", "Middle left", "Bottom right", "Bottom left"], group = "New entrants")
+string entrantsSizeInput = input.string("Tiny", "New-entrants table text size", options = ["Tiny", "Small", "Normal"], group = "New entrants")
+
+string entrantsPosition = switch entrantsCornerInput
+    "Top right" => position.top_right
+    "Top left" => position.top_left
+    "Middle right" => position.middle_right
+    "Bottom right" => position.bottom_right
+    "Bottom left" => position.bottom_left
+    => position.middle_left
+string entrantsSize = switch entrantsSizeInput
+    "Small" => size.small
+    "Normal" => size.normal
+    => size.tiny
+
 string sectorPosition = switch sectorCornerInput
     "Top right" => position.top_right
     "Top left" => position.top_left
@@ -227,6 +249,7 @@ bool rsStale = dataAgeDays > staleDaysInput
 string asofShort = str.format_time(asofTs, "dd MMM", "Asia/Kolkata")
 
 var table badge = table.new(badgePosition, 1, 3, force_overlay = true)
+var table entrantsTable = showEntrantsInput ? table.new(entrantsPosition, 2, 14, force_overlay = true) : na
 var table sectorTable = showSectorInput ? table.new(sectorPosition, 2, __NROWS__, force_overlay = true) : na
 
 if barstate.islast
@@ -281,6 +304,46 @@ if barstate.islast
         table.cell(badge, 0, 2, text = relText, text_color = relTxt, text_size = badgeSize, bgcolor = relBg, tooltip = relTip)
     else
         table.cell(badge, 0, 2, text = "", bgcolor = color.new(color.white, 100))
+
+    // New entrants: F&O stocks whose RS rose to the chosen level from below the chosen level last week (any chart)
+    if showEntrantsInput
+        string[] entItems = str.split(RS_DATA, ",")
+        string[] entSym = array.new_string()
+        int[] entCur = array.new_int()
+        int[] entPrv = array.new_int()
+        for item in entItems
+            string[] kv = str.split(item, ":")
+            if array.size(kv) == 2
+                string[] cp = str.split(array.get(kv, 1), ">")
+                if array.size(cp) == 2
+                    string pvTxt = array.get(cp, 1)
+                    if pvTxt != "-"
+                        int cNow = int(str.tonumber(array.get(cp, 0)))
+                        int cPrev = int(str.tonumber(pvTxt))
+                        if cNow >= entrantsMinInput and cPrev < entrantsFromInput
+                            array.push(entSym, array.get(kv, 0))
+                            array.push(entCur, cNow)
+                            array.push(entPrv, cPrev)
+        int[] entOrder = array.sort_indices(entCur, order.descending)
+        int entN = array.size(entOrder)
+        color entHdr = color.new(#131722, 10)
+        color entBg = color.new(#131722, 25)
+        color entClear = color.new(color.white, 100)
+        table.cell(entrantsTable, 0, 0, text = "New entrants: RS ≥ " + str.tostring(entrantsMinInput) + " (was < " + str.tostring(entrantsFromInput) + ")", text_color = color.white, text_size = entrantsSize, bgcolor = entHdr, text_halign = text.align_left)
+        table.cell(entrantsTable, 1, 0, text = asofShort + (rsStale ? " ⚠" : ""), text_color = rsStale ? color.rgb(214, 158, 46) : color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = entHdr, tooltip = "3M data as of " + RS_ASOF + ". Last week = " + RS_PREV)
+        for r = 0 to 11
+            if r < entN
+                int idx = array.get(entOrder, r)
+                table.cell(entrantsTable, 0, r + 1, text = array.get(entSym, idx), text_color = color.white, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left)
+                table.cell(entrantsTable, 1, r + 1, text = f_arrow(array.get(entPrv, idx), array.get(entCur, idx)), text_color = color.rgb(76, 217, 130), text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_right)
+            else if r == 0
+                table.cell(entrantsTable, 0, r + 1, text = "None this week", text_color = color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left)
+                table.cell(entrantsTable, 1, r + 1, text = "", bgcolor = entBg)
+            else
+                table.cell(entrantsTable, 0, r + 1, text = "", bgcolor = entClear)
+                table.cell(entrantsTable, 1, r + 1, text = "", bgcolor = entClear)
+        table.cell(entrantsTable, 0, 13, text = entN > 12 ? "+ " + str.tostring(entN - 12) + " more" : "", text_color = color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = entN > 12 ? entBg : entClear, text_halign = text.align_left)
+        table.cell(entrantsTable, 1, 13, text = "", bgcolor = entN > 12 ? entBg : entClear)
 
     // Sector table (3M)
     if showSectorInput
