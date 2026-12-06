@@ -28,7 +28,16 @@ def main():
     sec_data = ";".join(f"{name}:{rs['sectors'][name]['rs']}>{rs['sectors'][name]['rs_prev'] if rs['sectors'][name]['rs_prev'] is not None else '-'}:{rs['sectors'][name]['stocks_used']}"
                         for name in sorted(rs["sectors"], key=lambda n: -rs["sectors"][n]["rs"]))
     sec_members = ";".join(f"{name}=," + ",".join(tv(s) for s in lst) + "," for name, lst in uni.items())
+    ch_path = DIR / "universe_changes.json"
+    cutoff = (datetime.now(IST) - timedelta(days=190)).strftime("%Y-%m-%d")
+    ch_parts = []
+    if ch_path.exists():
+        for e in json.loads(ch_path.read_text()):
+            if e["date"] >= cutoff:
+                ch_parts += ["+" + tv(x) + "|" + e["date"] for x in e.get("added", {})]
+                ch_parts += ["-" + tv(x) + "|" + e["date"] for x in e.get("removed", {})]
     out = (pathlib.Path("scripts/pine_template.pine").read_text()
+           .replace("__CHANGES__", lit(",".join(ch_parts)))
            .replace("__ASOF__", asof).replace("__PREV__", prev if prev != "-" else "n/a")
            .replace("__GENERATED__", datetime.now(IST).strftime("%Y-%m-%d"))
            .replace("__NROWS__", str(len(rs["sectors"]) + 2))

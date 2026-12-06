@@ -132,6 +132,8 @@ int staleDaysInput = input.int(9, "Mark RS data stale after (days)", minval = 1,
 bool showEntrantsInput = input.bool(true, "Show new-entrants table", group = "New entrants", tooltip = "Lists every F&O stock whose 3M RS has just risen to the level below, from a lower level last week. Uses the weekly data, so it changes once a week.")
 int entrantsMinInput = input.int(75, "RS now at or above", minval = 1, maxval = 99, group = "New entrants")
 int entrantsFromInput = input.int(75, "...and RS last week below", minval = 2, maxval = 100, group = "New entrants", tooltip = "75 (same as the box above) = any stock that crossed the line this week. Lower it (for example 40) to list only big jumps, such as a stock that was at 40 or less and is now above 75. A stock with no RS last week is not listed.")
+bool showChangesInput = input.bool(true, "Also list stocks added to / removed from F&O", group = "New entrants", tooltip = "Added stocks show NEW with their current RS (last week -> now). Removed stocks are listed by name. The list comes from the weekly check against Research 360's F&O list.")
+int changeWeeksInput = input.int(4, "Keep F&O list changes visible for (weeks)", minval = 1, maxval = 26, group = "New entrants")
 string entrantsCornerInput = input.string("Middle left", "New-entrants table corner", options = ["Top right", "Top left", "Middle right", "Middle left", "Bottom right", "Bottom left"], group = "New entrants")
 string entrantsSizeInput = input.string("Tiny", "New-entrants table text size", options = ["Tiny", "Small", "Normal"], group = "New entrants")
 
@@ -175,6 +177,9 @@ string SEC_MEMBERS =
      "ty=,OBEROIRLTY,PRESTIGE,DLF,LODHA,GODREJPROP,PHOENIXLTD,;FMCG=,COLPAL,MARICO,GODREJCP,DABUR,NESTLEIND,BRITANNIA,PATANJALI,HINDUNILVR,;Consumer Durables=,BLUESTARCO,SYRMA,AMBER,CROMPTON,PGEL,KAYNES,DIXON,PREMIERENE,ASIANPAINT,VOLTAS,KEI,HAVELLS,POLYCAB,WAAREEENER,APARINDS,;Software & Services=,INFY,OFSS,LTM,COFORGE,POLICYBZR,PERSISTENT,TCS,HCLTECH,TECHM,PAYTM,CAMS,TATAELXSI,MPHASIS,WIPRO,KPITTECH,;Automobiles & Auto Components=,ATHERENERG,MOTHERSON,TIINDIA,SONACOMS,BAJAJ_AUTO,FORCEMOT,TVSMOTOR,HEROMOTOCO,EICHERMOT,BOSCHLTD,TMPV,UNOMINDA,MARUTI,M_M,HYUNDAI,ASHOKLEY,;Oil & Gas=,HINDPETRO,BPCL,ONGC,OIL,IOC,PETRONET,RELIANCE,;Utilities=,ADANIENSOL,JSWENERGY,NTPC,POWERGRID,NHPC,ENRIN,TATAPOWER,GAI" +
      "L,ADANIPOWER,ADANIGREEN,;Metals & Mining=,SAIL,HINDZINC,JINDALSTEL,JSWSTEEL,COALINDIA,TATASTEEL,VEDL,NMDC,APLAPOLLO,NATIONALUM,HINDALCO,;Retailing=,NYKAA,TRENT,DMART,ETERNAL,VMM,SWIGGY,NAUKRI,;Diversified=,BAJAJFINSV,ABCAPITAL,;Telecom Services=,IDEA,INDUSTOWER,BHARTIARTL,;Healthcare=,SAGILITY,MAXHEALTH,FORTIS,APOLLOHOSP,;Chemicals & Petrochemicals=,UPL,SRF,PIDILITIND,PIIND,NAVINFLUOR,;Pharmaceuticals & Biotechnology=,ZYDUSLIFE,AUROPHARMA,ALKEM,TORNTPHARM,LAURUSLABS,LUPIN,BIOCON,CIPLA,SUNPHARMA,MANKIND,DRREDDY,DIVISLAB,GLENMARK,ACUTAAS,;Textiles Apparels & Accessories=,PAGEIND,TITAN,KALYANKJIL,;Hotels Restaurants & Tourism=,JUBLFOOD,INDHOTEL,;Transportation=,INDIGO,ADANIPORTS,DELHIVERY,COCHI" +
      "NSHIP,CONCOR,;Food, Beverages & Tobacco=,UNITDSPR,ITC,RADICO,VBL,TATACONSUM,GODFRYPHLP,;Commercial Services & Supplies=,ADANIENT,;Fertilizers=,COROMANDEL,"
+// F&O list changes found by the weekly check against Research 360: +SYMBOL|date = added, -SYMBOL|date = removed
+string FNO_CHANGES =
+     "+ACUTAAS|2026-12-06,+APARINDS|2026-12-06,-IEX|2026-12-06,-IREDA|2026-12-06"
 
 f_rs(string code) =>
     string hay = "," + RS_DATA
@@ -256,7 +261,7 @@ bool rsStale = dataAgeDays > staleDaysInput
 string asofShort = str.format_time(asofTs, "dd MMM", "Asia/Kolkata")
 
 var table badge = table.new(badgePosition, 1, 3, force_overlay = true)
-var table entrantsTable = showEntrantsInput ? table.new(entrantsPosition, 2, 14, force_overlay = true) : na
+var table entrantsTable = showEntrantsInput ? table.new(entrantsPosition, 2, 24, force_overlay = true) : na
 var table sectorTable = showSectorInput ? table.new(sectorPosition, 2, 25, force_overlay = true) : na
 
 if barstate.islast
@@ -351,6 +356,45 @@ if barstate.islast
                 table.cell(entrantsTable, 1, r + 1, text = "", bgcolor = entClear)
         table.cell(entrantsTable, 0, 13, text = entN > 12 ? "+ " + str.tostring(entN - 12) + " more" : "", text_color = color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = entN > 12 ? entBg : entClear, text_halign = text.align_left)
         table.cell(entrantsTable, 1, 13, text = "", bgcolor = entN > 12 ? entBg : entClear)
+
+        // Stocks added to / removed from the F&O list recently (rows 14-23)
+        string[] chLabel = array.new_string()
+        string[] chValue = array.new_string()
+        color[] chColor = array.new_color()
+        string[] chTip = array.new_string()
+        if showChangesInput
+            string[] chItems = str.split(FNO_CHANGES, ",")
+            for chItem in chItems
+                string[] cf = str.split(chItem, "|")
+                if array.size(cf) == 2 and str.length(array.get(cf, 0)) > 1
+                    string chSign = str.substring(array.get(cf, 0), 0, 1)
+                    string chSym = str.substring(array.get(cf, 0), 1)
+                    string chDate = array.get(cf, 1)
+                    int chTs = timestamp("Asia/Kolkata", int(str.tonumber(str.substring(chDate, 0, 4))), int(str.tonumber(str.substring(chDate, 5, 7))), int(str.tonumber(str.substring(chDate, 8, 10))), 0, 0)
+                    if (timenow - chTs) / 86400000.0 <= changeWeeksInput * 7
+                        if chSign == "+"
+                            [chFound, chCur, chPrv] = f_rs(chSym)
+                            array.push(chLabel, chSym + "  NEW")
+                            array.push(chValue, chFound ? f_arrow(chPrv, chCur) : "RS –")
+                            array.push(chColor, chFound ? f_col(chPrv, chCur) : color.white)
+                            array.push(chTip, "Added to the F&O list on " + chDate + (chFound ? ". RS is shown last week -> now; last week's figure is worked out on today's list." : ". Not ranked yet (no RS data)."))
+                        else
+                            array.push(chLabel, chSym + "  removed")
+                            array.push(chValue, str.format_time(chTs, "dd MMM", "Asia/Kolkata"))
+                            array.push(chColor, color.rgb(255, 107, 107))
+                            array.push(chTip, "Removed from the F&O list on " + chDate + ". No longer ranked.")
+        int chN = array.size(chLabel)
+        table.cell(entrantsTable, 0, 14, text = chN > 0 ? "F&O list changes (last " + str.tostring(changeWeeksInput) + " wks)" : "", text_color = color.white, text_size = entrantsSize, bgcolor = chN > 0 ? entHdr : entClear, text_halign = text.align_left)
+        table.cell(entrantsTable, 1, 14, text = "", bgcolor = chN > 0 ? entHdr : entClear)
+        for k = 0 to 7
+            if k < chN
+                table.cell(entrantsTable, 0, 15 + k, text = array.get(chLabel, k), text_color = color.white, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left, tooltip = array.get(chTip, k))
+                table.cell(entrantsTable, 1, 15 + k, text = array.get(chValue, k), text_color = array.get(chColor, k), text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_right, tooltip = array.get(chTip, k))
+            else
+                table.cell(entrantsTable, 0, 15 + k, text = "", bgcolor = entClear)
+                table.cell(entrantsTable, 1, 15 + k, text = "", bgcolor = entClear)
+        table.cell(entrantsTable, 0, 23, text = chN > 8 ? "+ " + str.tostring(chN - 8) + " more changes" : "", text_color = color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = chN > 8 ? entBg : entClear, text_halign = text.align_left)
+        table.cell(entrantsTable, 1, 23, text = "", bgcolor = chN > 8 ? entBg : entClear)
 
     // Sector table (3M)
     if showSectorInput
