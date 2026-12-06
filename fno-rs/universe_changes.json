@@ -1,0 +1,14 @@
+[
+ {
+  "date": "2026-12-06",
+  "added": {
+   "ACUTAAS": "Pharmaceuticals & Biotechnology",
+   "APARINDS": "Consumer Durables"
+  },
+  "removed": {
+   "IEX": "Banking and Finance",
+   "IREDA": "Banking and Finance"
+  },
+  "sector_moved": {}
+ }
+]
