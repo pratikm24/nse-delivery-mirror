@@ -123,7 +123,7 @@ plot(relPts, "3M return vs index (pts)", display = display.data_window + display
 // ----- RS / sector settings -----
 bool showRsInput = input.bool(true, "Show 3M RS under the badge", group = "RS")
 bool showSectorInput = input.bool(true, "Show sector RS table", group = "RS")
-string sectorCornerInput = input.string("Top right", "Sector table corner", options = ["Top right", "Top left", "Middle right", "Middle left", "Bottom right", "Bottom left"], group = "RS")
+string sectorCornerInput = input.string("Bottom left", "Sector table corner", options = ["Top right", "Top left", "Middle right", "Middle left", "Bottom right", "Bottom left"], group = "RS")
 string sectorSizeInput = input.string("Tiny", "Sector table text size", options = ["Tiny", "Small", "Normal"], group = "RS")
 int trendThresholdInput = input.int(10, "RS trend: min weekly change (points)", minval = 1, maxval = 50, group = "RS", tooltip = "Screener column \"RS trend\": 1 = Rising (RS up by at least this many points vs last week), -1 = Falling (down by at least this many), 0 = Stale (smaller change).")
 int staleDaysInput = input.int(9, "Mark RS data stale after (days)", minval = 1, maxval = 60, group = "RS", tooltip = "The ranking is refreshed weekly. Older than this and the RS turns amber.")
@@ -134,7 +134,7 @@ int entrantsMinInput = input.int(75, "RS now at or above", minval = 1, maxval = 
 int entrantsFromInput = input.int(75, "...and RS last week below", minval = 2, maxval = 100, group = "New entrants", tooltip = "75 (same as the box above) = any stock that crossed the line this week. Lower it (for example 40) to list only big jumps, such as a stock that was at 40 or less and is now above 75. A stock with no RS last week is not listed.")
 bool showChangesInput = input.bool(true, "Also list stocks added to / removed from F&O", group = "New entrants", tooltip = "Added stocks show NEW with their current RS (last week -> now). Removed stocks are listed by name. The list comes from the weekly check against Research 360's F&O list.")
 int changeWeeksInput = input.int(4, "Keep F&O list changes visible for (weeks)", minval = 1, maxval = 26, group = "New entrants")
-string entrantsCornerInput = input.string("Middle left", "New-entrants table corner", options = ["Top right", "Top left", "Middle right", "Middle left", "Bottom right", "Bottom left"], group = "New entrants")
+string entrantsCornerInput = input.string("Top left", "New-entrants table corner", options = ["Top right", "Top left", "Middle right", "Middle left", "Bottom right", "Bottom left"], group = "New entrants")
 string entrantsSizeInput = input.string("Tiny", "New-entrants table text size", options = ["Tiny", "Small", "Normal"], group = "New entrants")
 
 string entrantsPosition = switch entrantsCornerInput
@@ -261,7 +261,7 @@ bool rsStale = dataAgeDays > staleDaysInput
 string asofShort = str.format_time(asofTs, "dd MMM", "Asia/Kolkata")
 
 var table badge = table.new(badgePosition, 1, 3, force_overlay = true)
-var table entrantsTable = showEntrantsInput ? table.new(entrantsPosition, 2, 24, force_overlay = true) : na
+var table entrantsTable = na
 var table sectorTable = showSectorInput ? table.new(sectorPosition, 2, 25, force_overlay = true) : na
 
 if barstate.islast
@@ -341,22 +341,6 @@ if barstate.islast
         color entHdr = color.new(#131722, 10)
         color entBg = color.new(#131722, 25)
         color entClear = color.new(color.white, 100)
-        table.cell(entrantsTable, 0, 0, text = "New entrants: RS ≥ " + str.tostring(entrantsMinInput) + " (was < " + str.tostring(entrantsFromInput) + ")", text_color = color.white, text_size = entrantsSize, bgcolor = entHdr, text_halign = text.align_left)
-        table.cell(entrantsTable, 1, 0, text = asofShort + (rsStale ? " ⚠" : ""), text_color = rsStale ? color.rgb(214, 158, 46) : color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = entHdr, tooltip = "3M data as of " + RS_ASOF + ". Last week = " + RS_PREV)
-        for r = 0 to 11
-            if r < entN
-                int idx = array.get(entOrder, r)
-                table.cell(entrantsTable, 0, r + 1, text = array.get(entSym, idx), text_color = color.white, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left)
-                table.cell(entrantsTable, 1, r + 1, text = f_arrow(array.get(entPrv, idx), array.get(entCur, idx)), text_color = color.rgb(76, 217, 130), text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_right)
-            else if r == 0
-                table.cell(entrantsTable, 0, r + 1, text = "None this week", text_color = color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left)
-                table.cell(entrantsTable, 1, r + 1, text = "", bgcolor = entBg)
-            else
-                table.cell(entrantsTable, 0, r + 1, text = "", bgcolor = entClear)
-                table.cell(entrantsTable, 1, r + 1, text = "", bgcolor = entClear)
-        table.cell(entrantsTable, 0, 13, text = entN > 12 ? "+ " + str.tostring(entN - 12) + " more" : "", text_color = color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = entN > 12 ? entBg : entClear, text_halign = text.align_left)
-        table.cell(entrantsTable, 1, 13, text = "", bgcolor = entN > 12 ? entBg : entClear)
-
         // Stocks added to / removed from the F&O list recently (rows 14-23)
         string[] chLabel = array.new_string()
         string[] chValue = array.new_string()
@@ -384,17 +368,43 @@ if barstate.islast
                             array.push(chColor, color.rgb(255, 107, 107))
                             array.push(chTip, "Removed from the F&O list on " + chDate + ". No longer ranked.")
         int chN = array.size(chLabel)
-        table.cell(entrantsTable, 0, 14, text = chN > 0 ? "F&O list changes (last " + str.tostring(changeWeeksInput) + " wks)" : "", text_color = color.white, text_size = entrantsSize, bgcolor = chN > 0 ? entHdr : entClear, text_halign = text.align_left)
-        table.cell(entrantsTable, 1, 14, text = "", bgcolor = chN > 0 ? entHdr : entClear)
-        for k = 0 to 7
-            if k < chN
-                table.cell(entrantsTable, 0, 15 + k, text = array.get(chLabel, k), text_color = color.white, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left, tooltip = array.get(chTip, k))
-                table.cell(entrantsTable, 1, 15 + k, text = array.get(chValue, k), text_color = array.get(chColor, k), text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_right, tooltip = array.get(chTip, k))
-            else
-                table.cell(entrantsTable, 0, 15 + k, text = "", bgcolor = entClear)
-                table.cell(entrantsTable, 1, 15 + k, text = "", bgcolor = entClear)
-        table.cell(entrantsTable, 0, 23, text = chN > 8 ? "+ " + str.tostring(chN - 8) + " more changes" : "", text_color = color.rgb(170, 170, 170), text_size = entrantsSize, bgcolor = chN > 8 ? entBg : entClear, text_halign = text.align_left)
-        table.cell(entrantsTable, 1, 23, text = "", bgcolor = chN > 8 ? entBg : entClear)
+        int entShown = math.max(1, math.min(entN, 12))
+        int chShown = math.min(chN, 8)
+        int totalRows = 1 + entShown + (entN > 12 ? 1 : 0) + (chN > 0 ? 1 + chShown + (chN > 8 ? 1 : 0) : 0)
+        if not na(entrantsTable)
+            table.delete(entrantsTable)
+        entrantsTable := table.new(entrantsPosition, 2, totalRows, force_overlay = true)
+        color entGrey = color.rgb(170, 170, 170)
+        int row = 0
+        table.cell(entrantsTable, 0, row, text = "New entrants: RS ≥ " + str.tostring(entrantsMinInput) + " (was < " + str.tostring(entrantsFromInput) + ")", text_color = color.white, text_size = entrantsSize, bgcolor = entHdr, text_halign = text.align_left)
+        table.cell(entrantsTable, 1, row, text = asofShort + (rsStale ? " ⚠" : ""), text_color = rsStale ? color.rgb(214, 158, 46) : entGrey, text_size = entrantsSize, bgcolor = entHdr, tooltip = "3M data as of " + RS_ASOF + ". Last week = " + RS_PREV)
+        row += 1
+        if entN == 0
+            table.cell(entrantsTable, 0, row, text = "None this week", text_color = entGrey, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left)
+            table.cell(entrantsTable, 1, row, text = "", bgcolor = entBg)
+            row += 1
+        else
+            for r = 0 to entShown - 1
+                int idx = array.get(entOrder, r)
+                table.cell(entrantsTable, 0, row, text = array.get(entSym, idx), text_color = color.white, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left)
+                table.cell(entrantsTable, 1, row, text = f_arrow(array.get(entPrv, idx), array.get(entCur, idx)), text_color = color.rgb(76, 217, 130), text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_right)
+                row += 1
+        if entN > 12
+            table.cell(entrantsTable, 0, row, text = "+ " + str.tostring(entN - 12) + " more", text_color = entGrey, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left)
+            table.cell(entrantsTable, 1, row, text = "", bgcolor = entBg)
+            row += 1
+        if chN > 0
+            table.cell(entrantsTable, 0, row, text = "F&O list changes (last " + str.tostring(changeWeeksInput) + " wks)", text_color = color.white, text_size = entrantsSize, bgcolor = entHdr, text_halign = text.align_left)
+            table.cell(entrantsTable, 1, row, text = "", bgcolor = entHdr)
+            row += 1
+            for k = 0 to chShown - 1
+                table.cell(entrantsTable, 0, row, text = array.get(chLabel, k), text_color = color.white, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left, tooltip = array.get(chTip, k))
+                table.cell(entrantsTable, 1, row, text = array.get(chValue, k), text_color = array.get(chColor, k), text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_right, tooltip = array.get(chTip, k))
+                row += 1
+            if chN > 8
+                table.cell(entrantsTable, 0, row, text = "+ " + str.tostring(chN - 8) + " more changes", text_color = entGrey, text_size = entrantsSize, bgcolor = entBg, text_halign = text.align_left)
+                table.cell(entrantsTable, 1, row, text = "", bgcolor = entBg)
+                row += 1
 
     // Sector table (3M)
     if showSectorInput
