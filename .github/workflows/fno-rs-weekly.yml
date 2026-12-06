@@ -25,6 +25,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check Research 360 stock list (additions / removals)
+        run: python scripts/fno_universe_check.py
+
       - name: Compute RS
         run: python scripts/fno_rs.py
 
@@ -39,7 +42,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No change."
           else
-            git commit -m "F&O RS: $(date -u +%Y-%m-%d)"
+            git commit -m "F&O RS: $(date -u +%Y-%m-%d) | $(cut -c1-200 fno-rs/universe_check.txt)"
             git pull --rebase
             git push
           fi
