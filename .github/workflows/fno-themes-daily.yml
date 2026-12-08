@@ -1,0 +1,53 @@
+name: F&O strong themes (daily)
+
+# Daily sector scan for the FnO RS script. Does not run or change the weekly 3M RS job.
+# Weekdays 19:15 IST (13:45 UTC), after NSE publishes the day's bhavcopy. Run by hand any time from the Actions tab.
+# Price history (~13 months, close + high) lives in the Actions cache, not in the repo.
+
+on:
+  schedule:
+    - cron: "45 13 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fno-rs
+  cancel-in-progress: false
+
+jobs:
+  themes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore price history
+        uses: actions/cache@v4
+        with:
+          path: fno-rs-themes-cache
+          key: themes-hist-${{ github.run_id }}
+          restore-keys: themes-hist-
+
+      - name: Compute strong themes
+        run: python scripts/fno_themes.py
+
+      - name: Build Pine script
+        run: python scripts/make_pine.py
+
+      - name: Commit results
+        run: |
+          git config user.name  "fno-rs-bot"
+          git config user.email "fno-rs-bot@users.noreply.github.com"
+          git add fno-rs/themes.json fno-rs/themes_pine.txt fno-rs/FnO_RS.pine
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "F&O themes: $(cut -d'|' -f1 fno-rs/themes_pine.txt)"
+            git pull --rebase
+            git push
+          fi

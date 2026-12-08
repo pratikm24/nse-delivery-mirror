@@ -36,7 +36,13 @@ def main():
             if e["date"] >= cutoff:
                 ch_parts += ["+" + tv(x) + "|" + e["date"] for x in e.get("added", {})]
                 ch_parts += ["-" + tv(x) + "|" + e["date"] for x in e.get("removed", {})]
+    th_path = DIR / "themes_pine.txt"
+    th_asof, th_d5, th_d2, th_n, th_data = ("2000-01-01", "-", "-", "0", "")
+    if th_path.exists():
+        th_asof, th_d5, th_d2, th_n, th_data = th_path.read_text().strip().split("|", 4)
     out = (pathlib.Path("scripts/pine_template.pine").read_text()
+           .replace("__TH_ASOF__", th_asof).replace("__TH_D5__", th_d5).replace("__TH_D2__", th_d2)
+           .replace("__TH_GROUPS__", th_n).replace("__TH_DATA__", lit(th_data, 900))
            .replace("__CHANGES__", lit(",".join(ch_parts)))
            .replace("__ASOF__", asof).replace("__PREV__", prev if prev != "-" else "n/a")
            .replace("__GENERATED__", datetime.now(IST).strftime("%Y-%m-%d"))
