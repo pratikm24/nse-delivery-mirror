@@ -203,12 +203,13 @@ string SEC_MEMBERS =
 string FNO_CHANGES =
      "+ACUTAAS|2026-12-06,+APARINDS|2026-12-06,-IEX|2026-12-06,-IREDA|2026-12-06"
 // Strong themes, written by the daily job: Group:rankNow>rank5ago:above50Now>5ago>2ago:nearHighNow>5ago>2ago:medianRS:stocks
-string TH_ASOF = "2000-01-01"
-string TH_D5 = "-"
-string TH_D2 = "-"
-int TH_GROUPS = 0
+string TH_ASOF = "2026-12-07"
+string TH_D5 = "2026-11-30"
+string TH_D2 = "2026-12-03"
+int TH_GROUPS = 23
 string TH_DATA =
-     ""
+     "Pharmaceuticals & Biotechnology:1>2:93>100>93:79>79>79:74:14;Realty:2>1:100>100>100:50>83>67:68:6;Hotels Restaurants & Tourism:3>3:50>50>50:50>50>50:56:2;FMCG:4>8:100>100>100:12>14>14:71:8;Software & Services:5>11:93>93>80:27>29>20:77:15;Food, Beverages & Tobacco:6>6:83>100>83:33>33>33:66:6;Automobiles & Auto Components:7>9:75>81>75:44>50>44:65:16;Healthcare:8>13:100>100>75:50>50>50:61:4;Banking and Finance:9>5:72>86>70:48>50>48:59:50;Oil & Gas:10>7:71>86>57:14>14>14:54:7;Fertilizers:11>4:100>100>100:0>0>0:50:1;Textiles Apparels & Accessories:12>18:67>67>67:67>67>33:31:3;Utilities:13>14:50>60>70:20>20>20:42:10;Chemicals & Petrochemicals:14>16:80>80>80:40>40>40:45:5;Diversified:15>12:100>100>100:50>50>50:42:2;Retailing:16>17:71>86>57:43>43>43:35:7;Cement and Construction:17>10:62>75>75:38>50>25:42:8;Transportation:18>19:60>60>60:40>40>40:53:5;Telecom Services:19>15:67>33>33:33>33>33:51:3;" +
+     "Consumer Durables:20>21:53>60>53:7>0>0:25:15;General Industrials:21>20:61>61>67:17>17>28:27:18;Metals & Mining:22>22:36>27>27:10>10>10:24:11;Commercial Services & Supplies:23>23:0>0>0:0>0>0:20:1"
 
 f_rs(string code) =>
     string hay = "," + RS_DATA
