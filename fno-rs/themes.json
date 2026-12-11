@@ -1,30 +1,30 @@
 {
- "data_date": "2026-12-09",
- "date_2_sessions_ago": "2026-12-07",
- "date_5_sessions_ago": "2026-12-02",
+ "data_date": "2026-12-10",
+ "date_2_sessions_ago": "2026-12-08",
+ "date_5_sessions_ago": "2026-12-03",
  "groups": 23,
  "stocks_with_3m_return": 217,
  "near_high_pct": 10.0,
- "generated": "2026-12-10T10:07:53+05:30",
+ "generated": "2026-12-11T12:19:38+05:30",
  "now": {
   "General Industrials": {
-   "avg_ret3m": -0.09353520616284716,
+   "avg_ret3m": -0.08428987856074377,
    "n": 18,
-   "above50": 67,
+   "above50": 61,
    "nearhigh": 22,
-   "median_rs": 28,
+   "median_rs": 32,
    "rank": 21
   },
   "Banking and Finance": {
-   "avg_ret3m": 0.05532147124567042,
+   "avg_ret3m": 0.043918453461727285,
    "n": 50,
-   "above50": 80,
-   "nearhigh": 54,
-   "median_rs": 60,
-   "rank": 6
+   "above50": 70,
+   "nearhigh": 50,
+   "median_rs": 59,
+   "rank": 8
   },
   "Cement and Construction": {
-   "avg_ret3m": -0.014575489118033746,
+   "avg_ret3m": -0.016156512884396443,
    "n": 8,
    "above50": 62,
    "nearhigh": 38,
@@ -32,87 +32,87 @@
    "rank": 16
   },
   "Realty": {
-   "avg_ret3m": 0.10369496906505156,
+   "avg_ret3m": 0.09387273875869291,
    "n": 6,
    "above50": 100,
    "nearhigh": 50,
-   "median_rs": 71,
-   "rank": 3
+   "median_rs": 69,
+   "rank": 2
   },
   "FMCG": {
-   "avg_ret3m": 0.05494594521955691,
+   "avg_ret3m": 0.050551173506283825,
    "n": 8,
-   "above50": 100,
-   "nearhigh": 25,
-   "median_rs": 64,
-   "rank": 7
+   "above50": 88,
+   "nearhigh": 12,
+   "median_rs": 60,
+   "rank": 5
   },
   "Consumer Durables": {
-   "avg_ret3m": -0.04873086891371828,
+   "avg_ret3m": -0.05878478847864466,
    "n": 15,
-   "above50": 60,
-   "nearhigh": 7,
+   "above50": 40,
+   "nearhigh": 0,
    "median_rs": 30,
    "rank": 20
   },
   "Software & Services": {
-   "avg_ret3m": 0.10798270196628097,
+   "avg_ret3m": 0.08886746942137265,
    "n": 15,
    "above50": 87,
-   "nearhigh": 33,
-   "median_rs": 84,
-   "rank": 2
+   "nearhigh": 27,
+   "median_rs": 78,
+   "rank": 3
   },
   "Automobiles & Auto Components": {
-   "avg_ret3m": 0.05659492252599428,
+   "avg_ret3m": 0.04740680170210396,
    "n": 16,
-   "above50": 75,
+   "above50": 69,
    "nearhigh": 50,
-   "median_rs": 64,
-   "rank": 5
+   "median_rs": 65,
+   "rank": 6
   },
   "Oil & Gas": {
-   "avg_ret3m": 0.03748991581372228,
+   "avg_ret3m": 0.019930690553881796,
    "n": 7,
    "above50": 57,
    "nearhigh": 14,
-   "median_rs": 56,
-   "rank": 9
+   "median_rs": 46,
+   "rank": 10
   },
   "Utilities": {
-   "avg_ret3m": -0.03647154569022661,
+   "avg_ret3m": -0.030031555090783667,
    "n": 10,
-   "above50": 50,
-   "nearhigh": 20,
-   "median_rs": 30,
+   "above50": 40,
+   "nearhigh": 10,
+   "median_rs": 34,
    "rank": 17
   },
   "Metals & Mining": {
-   "avg_ret3m": -0.11455627427244298,
+   "avg_ret3m": -0.12346305214521248,
    "n": 11,
-   "above50": 36,
+   "above50": 27,
    "nearhigh": 10,
    "median_rs": 20,
    "rank": 22
   },
   "Retailing": {
-   "avg_ret3m": 0.0011801237573175432,
+   "avg_ret3m": -0.00361485990132891,
    "n": 7,
    "above50": 71,
    "nearhigh": 57,
-   "median_rs": 52,
-   "rank": 13
+   "median_rs": 51,
+   "rank": 14
   },
   "Diversified": {
-   "avg_ret3m": -0.007659185262065382,
+   "avg_ret3m": -0.015429882762174718,
    "n": 2,
    "above50": 100,
    "nearhigh": 50,
-   "median_rs": 44,
+   "median_rs": 43,
    "rank": 15
   },
   "Telecom Services": {
-   "avg_ret3m": -0.037435486599087464,
+   "avg_ret3m": -0.03815287534763826,
    "n": 3,
    "above50": 33,
    "nearhigh": 33,
@@ -120,23 +120,209 @@
    "rank": 18
   },
   "Healthcare": {
-   "avg_ret3m": 0.020878148188760437,
+   "avg_ret3m": 0.010835915194856077,
    "n": 4,
    "above50": 100,
    "nearhigh": 50,
-   "median_rs": 58,
-   "rank": 10
+   "median_rs": 51,
+   "rank": 11
   },
   "Chemicals & Petrochemicals": {
-   "avg_ret3m": 0.0004522663590946996,
+   "avg_ret3m": 0.0061315155248125915,
    "n": 5,
    "above50": 80,
    "nearhigh": 40,
-   "median_rs": 43,
-   "rank": 14
+   "median_rs": 52,
+   "rank": 12
   },
   "Pharmaceuticals & Biotechnology": {
-   "avg_ret3m": 0.15449250462274672,
+   "avg_ret3m": 0.14872824624978495,
+   "n": 14,
+   "above50": 93,
+   "nearhigh": 79,
+   "median_rs": 75,
+   "rank": 1
+  },
+  "Textiles Apparels & Accessories": {
+   "avg_ret3m": -0.0014656310069799765,
+   "n": 3,
+   "above50": 67,
+   "nearhigh": 67,
+   "median_rs": 37,
+   "rank": 13
+  },
+  "Hotels Restaurants & Tourism": {
+   "avg_ret3m": 0.058848919129040056,
+   "n": 2,
+   "above50": 50,
+   "nearhigh": 50,
+   "median_rs": 54,
+   "rank": 4
+  },
+  "Transportation": {
+   "avg_ret3m": -0.040261006248096476,
+   "n": 5,
+   "above50": 60,
+   "nearhigh": 40,
+   "median_rs": 60,
+   "rank": 19
+  },
+  "Food, Beverages & Tobacco": {
+   "avg_ret3m": 0.04670470934853246,
+   "n": 6,
+   "above50": 67,
+   "nearhigh": 33,
+   "median_rs": 60,
+   "rank": 7
+  },
+  "Commercial Services & Supplies": {
+   "avg_ret3m": -0.18344598986091254,
+   "n": 1,
+   "above50": 0,
+   "nearhigh": 0,
+   "median_rs": 9,
+   "rank": 23
+  },
+  "Fertilizers": {
+   "avg_ret3m": 0.0338447423416075,
+   "n": 1,
+   "above50": 100,
+   "nearhigh": 0,
+   "median_rs": 59,
+   "rank": 9
+  }
+ },
+ "two_sessions_ago": {
+  "General Industrials": {
+   "avg_ret3m": -0.08601875436489387,
+   "n": 18,
+   "above50": 67,
+   "nearhigh": 22,
+   "median_rs": 24,
+   "rank": 21
+  },
+  "Banking and Finance": {
+   "avg_ret3m": 0.038681261491206834,
+   "n": 50,
+   "above50": 78,
+   "nearhigh": 50,
+   "median_rs": 56,
+   "rank": 8
+  },
+  "Cement and Construction": {
+   "avg_ret3m": -0.016747979770634733,
+   "n": 8,
+   "above50": 75,
+   "nearhigh": 38,
+   "median_rs": 41,
+   "rank": 15
+  },
+  "Realty": {
+   "avg_ret3m": 0.09369517171185433,
+   "n": 6,
+   "above50": 100,
+   "nearhigh": 50,
+   "median_rs": 70,
+   "rank": 2
+  },
+  "FMCG": {
+   "avg_ret3m": 0.05349431413672848,
+   "n": 8,
+   "above50": 100,
+   "nearhigh": 25,
+   "median_rs": 64,
+   "rank": 7
+  },
+  "Consumer Durables": {
+   "avg_ret3m": -0.04104702209558087,
+   "n": 15,
+   "above50": 67,
+   "nearhigh": 13,
+   "median_rs": 37,
+   "rank": 20
+  },
+  "Software & Services": {
+   "avg_ret3m": 0.06503779514544412,
+   "n": 15,
+   "above50": 93,
+   "nearhigh": 27,
+   "median_rs": 76,
+   "rank": 3
+  },
+  "Automobiles & Auto Components": {
+   "avg_ret3m": 0.05472722008053437,
+   "n": 16,
+   "above50": 75,
+   "nearhigh": 56,
+   "median_rs": 65,
+   "rank": 6
+  },
+  "Oil & Gas": {
+   "avg_ret3m": 0.03555647804574526,
+   "n": 7,
+   "above50": 71,
+   "nearhigh": 14,
+   "median_rs": 53,
+   "rank": 9
+  },
+  "Utilities": {
+   "avg_ret3m": -0.017346856644117392,
+   "n": 10,
+   "above50": 50,
+   "nearhigh": 20,
+   "median_rs": 36,
+   "rank": 16
+  },
+  "Metals & Mining": {
+   "avg_ret3m": -0.10534690790763959,
+   "n": 11,
+   "above50": 36,
+   "nearhigh": 10,
+   "median_rs": 21,
+   "rank": 22
+  },
+  "Retailing": {
+   "avg_ret3m": -0.027179018988704562,
+   "n": 7,
+   "above50": 71,
+   "nearhigh": 43,
+   "median_rs": 32,
+   "rank": 17
+  },
+  "Diversified": {
+   "avg_ret3m": -0.004042943043617631,
+   "n": 2,
+   "above50": 100,
+   "nearhigh": 50,
+   "median_rs": 46,
+   "rank": 14
+  },
+  "Telecom Services": {
+   "avg_ret3m": -0.03270419562474817,
+   "n": 3,
+   "above50": 33,
+   "nearhigh": 33,
+   "median_rs": 53,
+   "rank": 18
+  },
+  "Healthcare": {
+   "avg_ret3m": 0.03483496742391076,
+   "n": 4,
+   "above50": 100,
+   "nearhigh": 50,
+   "median_rs": 60,
+   "rank": 10
+  },
+  "Chemicals & Petrochemicals": {
+   "avg_ret3m": 0.008606910450055395,
+   "n": 5,
+   "above50": 80,
+   "nearhigh": 40,
+   "median_rs": 44,
+   "rank": 12
+  },
+  "Pharmaceuticals & Biotechnology": {
+   "avg_ret3m": 0.1423151971964868,
    "n": 14,
    "above50": 93,
    "nearhigh": 79,
@@ -144,307 +330,121 @@
    "rank": 1
   },
   "Textiles Apparels & Accessories": {
-   "avg_ret3m": 0.005002156818615304,
+   "avg_ret3m": 0.0028760621276457212,
    "n": 3,
    "above50": 67,
    "nearhigh": 67,
-   "median_rs": 35,
-   "rank": 12
-  },
-  "Hotels Restaurants & Tourism": {
-   "avg_ret3m": 0.06695768287924869,
-   "n": 2,
-   "above50": 50,
-   "nearhigh": 50,
-   "median_rs": 54,
-   "rank": 4
-  },
-  "Transportation": {
-   "avg_ret3m": -0.04315705633248954,
-   "n": 5,
-   "above50": 60,
-   "nearhigh": 40,
-   "median_rs": 55,
-   "rank": 19
-  },
-  "Food, Beverages & Tobacco": {
-   "avg_ret3m": 0.05488663605658726,
-   "n": 6,
-   "above50": 83,
-   "nearhigh": 33,
-   "median_rs": 63,
-   "rank": 8
-  },
-  "Commercial Services & Supplies": {
-   "avg_ret3m": -0.19025992849550677,
-   "n": 1,
-   "above50": 0,
-   "nearhigh": 0,
-   "median_rs": 6,
-   "rank": 23
-  },
-  "Fertilizers": {
-   "avg_ret3m": 0.011667600754063256,
-   "n": 1,
-   "above50": 100,
-   "nearhigh": 0,
-   "median_rs": 49,
-   "rank": 11
-  }
- },
- "two_sessions_ago": {
-  "General Industrials": {
-   "avg_ret3m": -0.08508060312099999,
-   "n": 18,
-   "above50": 61,
-   "nearhigh": 17,
-   "median_rs": 27,
-   "rank": 21
-  },
-  "Banking and Finance": {
-   "avg_ret3m": 0.03436162796605004,
-   "n": 50,
-   "above50": 72,
-   "nearhigh": 48,
-   "median_rs": 59,
-   "rank": 9
-  },
-  "Cement and Construction": {
-   "avg_ret3m": -0.028824703075296734,
-   "n": 8,
-   "above50": 62,
-   "nearhigh": 38,
-   "median_rs": 42,
-   "rank": 17
-  },
-  "Realty": {
-   "avg_ret3m": 0.06997685689419346,
-   "n": 6,
-   "above50": 100,
-   "nearhigh": 50,
-   "median_rs": 68,
-   "rank": 2
-  },
-  "FMCG": {
-   "avg_ret3m": 0.06400704585728052,
-   "n": 8,
-   "above50": 100,
-   "nearhigh": 12,
-   "median_rs": 71,
-   "rank": 4
-  },
-  "Consumer Durables": {
-   "avg_ret3m": -0.06891094540060837,
-   "n": 15,
-   "above50": 53,
-   "nearhigh": 7,
-   "median_rs": 25,
-   "rank": 20
-  },
-  "Software & Services": {
-   "avg_ret3m": 0.060530842375006916,
-   "n": 15,
-   "above50": 93,
-   "nearhigh": 27,
-   "median_rs": 77,
-   "rank": 5
-  },
-  "Automobiles & Auto Components": {
-   "avg_ret3m": 0.04071664915510069,
-   "n": 16,
-   "above50": 75,
-   "nearhigh": 44,
-   "median_rs": 65,
-   "rank": 7
-  },
-  "Oil & Gas": {
-   "avg_ret3m": 0.016857763519927533,
-   "n": 7,
-   "above50": 71,
-   "nearhigh": 14,
-   "median_rs": 54,
-   "rank": 10
-  },
-  "Utilities": {
-   "avg_ret3m": -0.011957729151184848,
-   "n": 10,
-   "above50": 50,
-   "nearhigh": 20,
-   "median_rs": 42,
+   "median_rs": 36,
    "rank": 13
   },
-  "Metals & Mining": {
-   "avg_ret3m": -0.10914131394175984,
-   "n": 11,
-   "above50": 36,
-   "nearhigh": 10,
-   "median_rs": 24,
-   "rank": 22
-  },
-  "Retailing": {
-   "avg_ret3m": -0.02419427989423582,
-   "n": 7,
-   "above50": 71,
-   "nearhigh": 43,
-   "median_rs": 35,
-   "rank": 16
-  },
-  "Diversified": {
-   "avg_ret3m": -0.022624580831144103,
-   "n": 2,
-   "above50": 100,
-   "nearhigh": 50,
-   "median_rs": 42,
-   "rank": 15
-  },
-  "Telecom Services": {
-   "avg_ret3m": -0.03447699487520269,
-   "n": 3,
-   "above50": 67,
-   "nearhigh": 33,
-   "median_rs": 51,
-   "rank": 19
-  },
-  "Healthcare": {
-   "avg_ret3m": 0.03669329675145325,
-   "n": 4,
-   "above50": 100,
-   "nearhigh": 50,
-   "median_rs": 61,
-   "rank": 8
-  },
-  "Chemicals & Petrochemicals": {
-   "avg_ret3m": -0.012258641821383764,
-   "n": 5,
-   "above50": 80,
-   "nearhigh": 40,
-   "median_rs": 45,
-   "rank": 14
-  },
-  "Pharmaceuticals & Biotechnology": {
-   "avg_ret3m": 0.14976148726953223,
-   "n": 14,
-   "above50": 93,
-   "nearhigh": 79,
-   "median_rs": 74,
-   "rank": 1
-  },
-  "Textiles Apparels & Accessories": {
-   "avg_ret3m": -0.003088224207903815,
-   "n": 3,
-   "above50": 67,
-   "nearhigh": 67,
-   "median_rs": 31,
-   "rank": 12
-  },
   "Hotels Restaurants & Tourism": {
-   "avg_ret3m": 0.06519041799277886,
+   "avg_ret3m": 0.05735064529558703,
    "n": 2,
    "above50": 50,
    "nearhigh": 50,
-   "median_rs": 56,
-   "rank": 3
+   "median_rs": 54,
+   "rank": 4
   },
   "Transportation": {
-   "avg_ret3m": -0.03157157687985708,
+   "avg_ret3m": -0.03330333238803036,
    "n": 5,
    "above50": 60,
    "nearhigh": 40,
-   "median_rs": 53,
-   "rank": 18
+   "median_rs": 52,
+   "rank": 19
   },
   "Food, Beverages & Tobacco": {
-   "avg_ret3m": 0.049095079989367685,
+   "avg_ret3m": 0.05678864472300706,
    "n": 6,
    "above50": 83,
-   "nearhigh": 33,
-   "median_rs": 66,
-   "rank": 6
+   "nearhigh": 50,
+   "median_rs": 68,
+   "rank": 5
   },
   "Commercial Services & Supplies": {
-   "avg_ret3m": -0.11393220338983046,
+   "avg_ret3m": -0.1308116894111272,
    "n": 1,
    "above50": 0,
    "nearhigh": 0,
-   "median_rs": 20,
+   "median_rs": 15,
    "rank": 23
   },
   "Fertilizers": {
-   "avg_ret3m": 0.0053681758330801355,
+   "avg_ret3m": 0.025062785095587126,
    "n": 1,
    "above50": 100,
    "nearhigh": 0,
-   "median_rs": 50,
+   "median_rs": 54,
    "rank": 11
   }
  },
  "five_sessions_ago": {
   "General Industrials": {
-   "avg_ret3m": -0.06891678090675188,
+   "avg_ret3m": -0.06978067743707318,
    "n": 18,
-   "above50": 56,
-   "nearhigh": 22,
-   "median_rs": 33,
+   "above50": 67,
+   "nearhigh": 28,
+   "median_rs": 32,
    "rank": 21
   },
   "Banking and Finance": {
-   "avg_ret3m": 0.03873456585241304,
+   "avg_ret3m": 0.02446314185258676,
    "n": 50,
-   "above50": 80,
-   "nearhigh": 44,
-   "median_rs": 58,
-   "rank": 4
+   "above50": 70,
+   "nearhigh": 48,
+   "median_rs": 56,
+   "rank": 6
   },
   "Cement and Construction": {
-   "avg_ret3m": -0.01195914054370649,
+   "avg_ret3m": -0.02516798274588178,
    "n": 8,
    "above50": 75,
-   "nearhigh": 38,
-   "median_rs": 49,
-   "rank": 12
+   "nearhigh": 25,
+   "median_rs": 46,
+   "rank": 16
   },
   "Realty": {
-   "avg_ret3m": 0.08675478320746498,
+   "avg_ret3m": 0.05933814787244294,
    "n": 6,
    "above50": 100,
    "nearhigh": 67,
-   "median_rs": 75,
+   "median_rs": 66,
    "rank": 2
   },
   "FMCG": {
-   "avg_ret3m": 0.03342991530741009,
+   "avg_ret3m": 0.03903539889237306,
    "n": 8,
    "above50": 100,
    "nearhigh": 14,
-   "median_rs": 68,
-   "rank": 5
+   "median_rs": 69,
+   "rank": 4
   },
   "Consumer Durables": {
-   "avg_ret3m": -0.06539742287198266,
+   "avg_ret3m": -0.06670047215594956,
    "n": 15,
-   "above50": 60,
+   "above50": 53,
    "nearhigh": 0,
    "median_rs": 26,
    "rank": 20
   },
   "Software & Services": {
-   "avg_ret3m": -0.01185674603311635,
+   "avg_ret3m": -0.016039612438424326,
    "n": 15,
-   "above50": 87,
-   "nearhigh": 21,
+   "above50": 80,
+   "nearhigh": 20,
    "median_rs": 66,
-   "rank": 11
+   "rank": 13
   },
   "Automobiles & Auto Components": {
-   "avg_ret3m": 0.03211334072140243,
+   "avg_ret3m": 0.03699380713910156,
    "n": 16,
    "above50": 75,
    "nearhigh": 44,
-   "median_rs": 69,
-   "rank": 6
+   "median_rs": 68,
+   "rank": 5
   },
   "Oil & Gas": {
-   "avg_ret3m": -0.006242597843577423,
+   "avg_ret3m": -0.0012026536756866793,
    "n": 7,
    "above50": 57,
    "nearhigh": 14,
@@ -452,79 +452,79 @@
    "rank": 10
   },
   "Utilities": {
-   "avg_ret3m": -0.013663122697112262,
+   "avg_ret3m": -0.009382971940149486,
    "n": 10,
    "above50": 70,
    "nearhigh": 20,
-   "median_rs": 42,
-   "rank": 13
+   "median_rs": 46,
+   "rank": 12
   },
   "Metals & Mining": {
-   "avg_ret3m": -0.11794637872014459,
+   "avg_ret3m": -0.12107773971535116,
    "n": 11,
-   "above50": 36,
+   "above50": 27,
    "nearhigh": 10,
-   "median_rs": 19,
+   "median_rs": 18,
    "rank": 23
   },
   "Retailing": {
-   "avg_ret3m": -0.026531231544403875,
+   "avg_ret3m": -0.024189553236355046,
    "n": 7,
    "above50": 57,
    "nearhigh": 43,
-   "median_rs": 34,
-   "rank": 17
+   "median_rs": 38,
+   "rank": 15
   },
   "Diversified": {
-   "avg_ret3m": -0.024764516449518714,
+   "avg_ret3m": -0.03188168514388051,
    "n": 2,
    "above50": 100,
    "nearhigh": 50,
-   "median_rs": 46,
-   "rank": 16
+   "median_rs": 41,
+   "rank": 18
   },
   "Telecom Services": {
-   "avg_ret3m": -0.03368115741798309,
+   "avg_ret3m": -0.024148659916756743,
    "n": 3,
    "above50": 33,
    "nearhigh": 33,
-   "median_rs": 47,
-   "rank": 18
+   "median_rs": 52,
+   "rank": 14
   },
   "Healthcare": {
-   "avg_ret3m": -0.022016151203183454,
+   "avg_ret3m": 0.021621719934154876,
    "n": 4,
    "above50": 75,
-   "nearhigh": 25,
-   "median_rs": 50,
-   "rank": 15
+   "nearhigh": 50,
+   "median_rs": 56,
+   "rank": 8
   },
   "Chemicals & Petrochemicals": {
-   "avg_ret3m": -0.020337015285912807,
+   "avg_ret3m": -0.027199055177337228,
    "n": 5,
    "above50": 80,
    "nearhigh": 40,
-   "median_rs": 40,
-   "rank": 14
+   "median_rs": 44,
+   "rank": 17
   },
   "Pharmaceuticals & Biotechnology": {
-   "avg_ret3m": 0.11406621614828591,
+   "avg_ret3m": 0.12978456086060663,
    "n": 14,
    "above50": 93,
    "nearhigh": 79,
-   "median_rs": 72,
+   "median_rs": 78,
    "rank": 1
   },
   "Textiles Apparels & Accessories": {
-   "avg_ret3m": -0.0035056776648511403,
+   "avg_ret3m": -0.005644570233158601,
    "n": 3,
-   "above50": 33,
+   "above50": 67,
    "nearhigh": 33,
-   "median_rs": 24,
-   "rank": 9
+   "median_rs": 27,
+   "rank": 11
   },
   "Hotels Restaurants & Tourism": {
-   "avg_ret3m": 0.06447039702304391,
+   "avg_ret3m": 0.050717474796510675,
    "n": 2,
    "above50": 50,
    "nearhigh": 50,
@@ -532,36 +532,36 @@
    "rank": 3
   },
   "Transportation": {
-   "avg_ret3m": -0.03541665328041146,
+   "avg_ret3m": -0.041690143206244354,
    "n": 5,
    "above50": 60,
    "nearhigh": 40,
-   "median_rs": 49,
+   "median_rs": 48,
    "rank": 19
   },
   "Food, Beverages & Tobacco": {
-   "avg_ret3m": 0.02617477789690899,
+   "avg_ret3m": 0.021707691782890226,
    "n": 6,
-   "above50": 67,
+   "above50": 83,
    "nearhigh": 33,
-   "median_rs": 56,
+   "median_rs": 60,
    "rank": 7
   },
   "Commercial Services & Supplies": {
-   "avg_ret3m": -0.09744795629019998,
+   "avg_ret3m": -0.10341261633919341,
    "n": 1,
    "above50": 0,
    "nearhigh": 0,
-   "median_rs": 21,
+   "median_rs": 23,
    "rank": 22
   },
   "Fertilizers": {
-   "avg_ret3m": 0.01117726940353081,
+   "avg_ret3m": 0.01434267073991613,
    "n": 1,
    "above50": 100,
    "nearhigh": 0,
-   "median_rs": 50,
-   "rank": 8
+   "median_rs": 55,
+   "rank": 9
   }
  },
  "corporate_actions": [
