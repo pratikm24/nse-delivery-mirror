@@ -37,6 +37,8 @@ HIGH_WINDOW_DAYS = 182
 HIGH_WINDOW_WEEKS = 26
 MIN_SESSIONS_HIGH = 100
 RANK_BY = "median 3M RS"
+SAVED_CA_MAX_AGE_DAYS = 10
+BIG_MOVE = 1.4                  # one-day close ratio above 1.4x or below 1/1.4 after the saved list
 
 
 def parse_close_high(text, wanted):
@@ -115,14 +117,27 @@ def main():
         print(f"ERROR: only {len(sess)} sessions of history; refusing to publish.")
         sys.exit(1)
 
-    raw = []
-    a = date.fromisoformat(sess[0])
-    while a <= today:                                   # quarterly chunks
-        b = min(a + timedelta(days=90), today)
-        raw += fetch_corp_actions(a, b)
-        a = b + timedelta(days=1)
-    if not raw:
-        raise RuntimeError("corporate actions list came back empty; refusing to publish")
+    raw, ca_source, saved_upto = [], "NSE (fetched this run)", None
+    try:
+        a = date.fromisoformat(sess[0])
+        while a <= today:                               # quarterly chunks
+            b = min(a + timedelta(days=90), today)
+            raw += fetch_corp_actions(a, b)
+            a = b + timedelta(days=1)
+        if not raw:
+            raise RuntimeError("corporate actions list came back empty")
+    except Exception as e:  # noqa: BLE001
+        # NSE sometimes refuses GitHub's servers. Fall back to the list saved by the last good run,
+        # only if that run was recent; a large one-day move after it excludes the stock (see below).
+        prev = json.loads((DIR / "themes.json").read_text()) if (DIR / "themes.json").exists() else {}
+        saved_upto = (prev.get("corporate_actions_fetched_upto") or prev.get("generated", "")[:10]) or None
+        if not saved_upto or (today - date.fromisoformat(saved_upto)).days > SAVED_CA_MAX_AGE_DAYS:
+            raise RuntimeError(f"corporate actions fetch failed ({e}) and no saved list from the last "
+                               f"{SAVED_CA_MAX_AGE_DAYS} days; refusing to publish")
+        raw = [{"symbol": x["symbol"], "subject": x["subject"],
+                "exDate": date.fromisoformat(x["ex"]).strftime("%d-%b-%Y")} for x in prev.get("corporate_actions", [])]
+        ca_source = f"saved list fetched up to {saved_upto} (NSE refused this run)"
+        print(f"  WARN NSE corporate actions failed ({e}); using {ca_source}")
     adj, bad, audit, seen = {}, {}, [], set()
     for row in raw:
         sym = str(row.get("symbol", "")).strip()
@@ -166,6 +181,16 @@ def main():
                 if abs(jump) > 0.25:
                     print(f"  WARN {x['symbol']} {x['ex']}: adjusted move {jump:+.1%}; treating as unadjustable")
                     bad.setdefault(x["symbol"], set()).add(x["ex"])
+
+    if saved_upto:                                      # possible unlisted split/bonus after the saved list
+        for s, ser in series.items():
+            ds = [d for d in sorted(ser) if d > saved_upto]
+            for d in ds:
+                i = sess.index(d)
+                prevd = next((x for x in reversed(sess[:i]) if x in ser), None)
+                if prevd and not 1 / BIG_MOVE <= ser[d][0] / ser[prevd][0] <= BIG_MOVE:
+                    print(f"  WARN {s} {d}: one-day move {ser[d][0] / ser[prevd][0] - 1:+.0%} after the saved list; excluded where it matters")
+                    bad.setdefault(s, set()).add(d)
 
     def blocked(s, lo, hi):
         return any(lo < e <= hi for e in bad.get(s, ()))
@@ -223,6 +248,8 @@ def main():
     full = {"data_date": d0, "date_2_sessions_ago": d2, "date_5_sessions_ago": d5, "groups": len(secs),
             "stocks_with_3m_return": n0, "near_high_pct": NEAR_HIGH_PCT,
             "high_window_weeks": HIGH_WINDOW_WEEKS, "rank_by": RANK_BY,
+            "corporate_actions_source": ca_source,
+            "corporate_actions_fetched_upto": saved_upto or today.isoformat(),
             "generated": datetime.now(IST).isoformat(timespec="seconds"),
             "now": m0, "two_sessions_ago": m2, "five_sessions_ago": m5, "corporate_actions": audit}
     (DIR / "themes.json").write_text(json.dumps(full, indent=1))
