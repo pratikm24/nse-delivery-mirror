@@ -6,12 +6,13 @@ Price history (close + high, about 13 months) is kept in fno-rs-themes-cache/his
 workflow stores in the GitHub Actions cache, not in the repo.
 
 For each sector, on three dates (latest session = d0, 2 sessions earlier = d2, 5 sessions earlier = d5):
-  rank      1 = strongest. Sectors ordered by the equal-weight average 3M return of their stocks
-            (3M return = close / close on the last session on or before the date minus 3 months - 1)
+  rank      1 = strongest. Sectors ordered by their median stock RS (below); ties broken by the
+            equal-weight average 3M return (3M return = close / close on the last session on or
+            before the date minus 3 months - 1)
   above50   % of the sector's stocks closing above their 50-day simple average of closes
-  nearhigh  % of the sector's stocks closing within NEAR_HIGH_PCT of their 52-week high
-            (52-week high = highest daily HIGH over the last 365 calendar days; a stock needs
-             at least 200 sessions of history to count)
+  nearhigh  % of the sector's stocks closing within NEAR_HIGH_PCT of their 26-week high
+            (26-week high = highest daily HIGH over the last 182 calendar days; a stock needs
+             at least 100 sessions of history to count)
   medRS     median stock RS in the sector; stock RS = percentile 1..99 of the 3M return among
             all F&O stocks with a valid 3M return on that date
 Corporate actions (NSE list): split and bonus ex-dates are adjusted using the ratio in NSE's own text
@@ -32,7 +33,10 @@ DIR = pathlib.Path("fno-rs")
 CACHE = pathlib.Path(os.environ.get("THEMES_CACHE", "fno-rs-themes-cache")) / "history.json"
 HISTORY_DAYS = 400
 NEAR_HIGH_PCT = 10.0
-MIN_SESSIONS_52W = 200
+HIGH_WINDOW_DAYS = 182
+HIGH_WINDOW_WEEKS = 26
+MIN_SESSIONS_HIGH = 100
+RANK_BY = "median 3M RS"
 
 
 def parse_close_high(text, wanted):
@@ -171,7 +175,7 @@ def main():
         ref_t = months_back(date.fromisoformat(d0), 3).isoformat()
         refs = [x for x in sess if x <= ref_t]
         ref = refs[-1] if refs else None
-        lo52 = (date.fromisoformat(d0) - timedelta(days=365)).isoformat()
+        lo52 = (date.fromisoformat(d0) - timedelta(days=HIGH_WINDOW_DAYS)).isoformat()
         rets, above, near = {}, {}, {}
         for s in wanted:
             ser = series[s]
@@ -184,7 +188,7 @@ def main():
             if len(last50) == 50 and not blocked(s, last50[0], d0):
                 above[s] = c > sum(ser[x][0] for x in last50) / 50
             win = [x for x in sess[: i0 + 1] if x > lo52 and x in ser]
-            if len(win) >= MIN_SESSIONS_52W and not blocked(s, win[0], d0):
+            if len(win) >= MIN_SESSIONS_HIGH and not blocked(s, win[0], d0):
                 near[s] = c >= (1 - NEAR_HIGH_PCT / 100) * max(ser[x][1] for x in win)
         rs = percentiles(rets)
         out = {}
@@ -199,8 +203,8 @@ def main():
             out[sec] = {"avg_ret3m": sum(r) / len(r), "n": len(r),
                         "above50": round(100 * sum(ab) / len(ab)) if ab else None,
                         "nearhigh": round(100 * sum(nh) / len(nh)) if nh else None,
-                        "median_rs": int(round(med))}
-        for i, sec in enumerate(sorted(out, key=lambda k: -out[k]["avg_ret3m"])):
+                        "median_rs": int(round(med)), "median_rs_exact": med}
+        for i, sec in enumerate(sorted(out, key=lambda k: (-out[k]["median_rs_exact"], -out[k]["avg_ret3m"]))):
             out[sec]["rank"] = i + 1
         return out, len(rets)
 
@@ -218,6 +222,7 @@ def main():
     (DIR / "themes_pine.txt").write_text(f"{d0}|{d5}|{d2}|{len(secs)}|{';'.join(parts)}\n")
     full = {"data_date": d0, "date_2_sessions_ago": d2, "date_5_sessions_ago": d5, "groups": len(secs),
             "stocks_with_3m_return": n0, "near_high_pct": NEAR_HIGH_PCT,
+            "high_window_weeks": HIGH_WINDOW_WEEKS, "rank_by": RANK_BY,
             "generated": datetime.now(IST).isoformat(timespec="seconds"),
             "now": m0, "two_sessions_ago": m2, "five_sessions_ago": m5, "corporate_actions": audit}
     (DIR / "themes.json").write_text(json.dumps(full, indent=1))

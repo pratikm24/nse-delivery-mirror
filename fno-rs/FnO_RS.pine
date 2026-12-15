@@ -162,9 +162,9 @@ string sectorSize = switch sectorSizeInput
     => size.tiny
 
 // ----- Strong themes (daily) settings -----
-bool showThemesInput = input.bool(true, "Show strong-themes table", group = "Strong themes (daily)", tooltip = "Daily scan of the F&O sectors. Rank 1 = strongest by equal-weight 3M return. Compares the latest session with 5 sessions earlier.")
-bool themesAllInput = input.bool(false, "Show all groups", group = "Strong themes (daily)", tooltip = "Off = only groups marked Improving or Weakening, plus this chart's group.")
-int themesMoveInput = input.int(3, "Verdict: rank change of at least (places)", minval = 1, maxval = 20, group = "Strong themes (daily)", tooltip = "Improving = rank up by at least this many places in 5 sessions AND % above 50-DMA up AND % near 52W high up. Weakening = the reverse. Anything else = Steady.")
+bool showThemesInput = input.bool(true, "Show strong-themes table", group = "Strong themes (daily)", tooltip = "Daily scan of the F&O sectors. Rank 1 = strongest (hover the table title for what the rank is based on). Compares the latest session with 5 sessions earlier.")
+bool themesAllInput = input.bool(false, "Show all groups", group = "Strong themes (daily)", tooltip = "Off = groups marked Improving or Weakening, groups whose rank moved by at least the places below (either way), and this chart's group.")
+int themesMoveInput = input.int(3, "Verdict: rank change of at least (places)", minval = 1, maxval = 20, group = "Strong themes (daily)", tooltip = "Improving = rank up by at least this many places in 5 sessions AND % above 50-DMA up AND % near high up. Weakening = the reverse. Steady = rank and both breadth numbers unchanged. Anything else = Mixed. Groups whose rank moved by at least this many places are always listed.")
 int themesStaleInput = input.int(4, "Mark themes data stale after (days)", minval = 1, maxval = 30, group = "Strong themes (daily)")
 string themesCornerInput = input.string("Bottom center", "Strong-themes table corner", options = ["Top left", "Top center", "Top right", "Middle left", "Middle center", "Middle right", "Bottom left", "Bottom center", "Bottom right"], group = "Strong themes (daily)")
 string themesSizeInput = input.string("Tiny", "Strong-themes table text size", options = ["Tiny", "Small", "Normal"], group = "Strong themes (daily)")
@@ -206,6 +206,8 @@ string FNO_CHANGES =
 string TH_ASOF = "2026-12-10"
 string TH_D5 = "2026-12-03"
 string TH_D2 = "2026-12-08"
+string TH_HIGHW = "52"
+string TH_RANKBY = "equal-weight 3M return"
 int TH_GROUPS = 23
 string TH_DATA =
      "Pharmaceuticals & Biotechnology:1>1:93>93>93:79>79>79:75:14;Realty:2>2:100>100>100:50>67>50:69:6;Software & Services:3>13:87>80>93:27>20>27:78:15;Hotels Restaurants & Tourism:4>3:50>50>50:50>50>50:54:2;FMCG:5>4:88>100>100:12>14>25:60:8;Automobiles & Auto Components:6>5:69>75>75:50>44>56:65:16;Food, Beverages & Tobacco:7>7:67>83>83:33>33>50:60:6;Banking and Finance:8>6:70>70>78:50>48>50:59:50;Fertilizers:9>9:100>100>100:0>0>0:59:1;Oil & Gas:10>10:57>57>71:14>14>14:46:7;Healthcare:11>8:100>75>100:50>50>50:51:4;Chemicals & Petrochemicals:12>17:80>80>80:40>40>40:52:5;Textiles Apparels & Accessories:13>11:67>67>67:67>33>67:37:3;Retailing:14>15:71>57>71:57>43>43:51:7;Diversified:15>18:100>100>100:50>50>50:43:2;Cement and Construction:16>16:62>75>75:38>25>38:40:8;Utilities:17>12:40>70>50:10>20>20:34:10;Telecom Services:18>14:33>33>33:33>33>33:47:3;Transportation:19>19:60>60>60:40>40>40:60:5;Con" +
@@ -503,14 +505,16 @@ if barstate.islast and showThemesInput and str.length(TH_DATA) > 0
             int up = na(r5) ? na : r5 - rNow
             bool improving = not na(up) and up >= themesMoveInput and not na(a0) and not na(a5) and a0 > a5 and not na(h0) and not na(h5) and h0 > h5
             bool weakening = not na(up) and up <= -themesMoveInput and not na(a0) and not na(a5) and a0 < a5 and not na(h0) and not na(h5) and h0 < h5
-            string verdict = improving ? "Improving" : weakening ? "Weakening" : "Steady"
+            bool flat = not na(up) and up == 0 and not na(a0) and not na(a5) and a0 == a5 and not na(h0) and not na(h5) and h0 == h5
+            string verdict = improving ? "Improving" : weakening ? "Weakening" : flat ? "Steady" : "Mixed"
+            bool rankMoved = not na(up) and math.abs(up) >= themesMoveInput
             bool steamKnown = not na(a0) and not na(a2) and not na(h0) and not na(h2)
             bool holding = steamKnown and a0 >= a2 and h0 >= h2
             bool mine = nm == mySector
-            if themesAllInput or verdict != "Steady" or mine
+            if themesAllInput or improving or weakening or rankMoved or mine
                 array.push(tName, nm + (cnt <= 2 ? " *" : ""))
                 array.push(tVerdict, verdict)
-                array.push(tVcol, improving ? thGreen : weakening ? thRed : thGrey)
+                array.push(tVcol, improving ? thGreen : weakening ? thRed : flat ? thGrey : color.white)
                 array.push(tRank, (na(r5) ? "" : str.tostring(r5) + " → ") + str.tostring(rNow))
                 array.push(tRcol, na(up) or up == 0 ? color.white : up > 0 ? thGreen : thRed)
                 array.push(tAb, f_thchg(a0, a5))
@@ -529,16 +533,16 @@ if barstate.islast and showThemesInput and str.length(TH_DATA) > 0
     themesTable := table.new(themesPosition, 7, 2 + math.max(tN, 1), force_overlay = true)
     color thHdr = color.new(#131722, 10)
     color thBg = color.new(#131722, 25)
-    string thTip = "Daily scan of the " + str.tostring(TH_GROUPS) + " F&O sectors. Latest session " + TH_ASOF + ", compared with " + TH_D5 + " (5 sessions earlier); steam check vs " + TH_D2 + " (2 sessions earlier).\nRank 1 = highest equal-weight 3M return.\nNear 52W high = close within 10% of the 52-week high.\nMedian RS = median 3M RS (1-99, daily) of the group's stocks.\nImproving = rank up " + str.tostring(themesMoveInput) + "+ places AND both breadth columns up. Weakening = the reverse. Else Steady.\nSteam check: Holding = neither breadth column fell vs 2 sessions ago; Fading = one fell.\n* = only 1-2 stocks, noisy."
+    string thTip = "Daily scan of the " + str.tostring(TH_GROUPS) + " F&O sectors. Latest session " + TH_ASOF + ", compared with " + TH_D5 + " (5 sessions earlier); steam check vs " + TH_D2 + " (2 sessions earlier).\nRank 1 = highest " + TH_RANKBY + ".\nNear " + TH_HIGHW + "W high = close within 10% of the " + TH_HIGHW + "-week high.\nMedian RS = median 3M RS (1-99, daily) of the group's stocks.\nImproving = rank up " + str.tostring(themesMoveInput) + "+ places AND both breadth columns up. Weakening = the reverse. Steady = nothing changed. Else Mixed.\nSteam check: Holding = neither breadth column fell vs 2 sessions ago; Fading = one fell.\n* = only 1-2 stocks, noisy."
     table.cell(themesTable, 0, 0, text = "Strong themes  " + str.format_time(thAsofTs, "dd MMM", "Asia/Kolkata") + (thStale ? " ⚠" : ""), text_color = thStale ? thAmber : color.white, text_size = themesSize, bgcolor = thHdr, text_halign = text.align_left, tooltip = thTip)
     table.cell(themesTable, 1, 0, text = "Verdict", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     table.cell(themesTable, 2, 0, text = "Rank of " + str.tostring(TH_GROUPS) + " (5d → now)", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     table.cell(themesTable, 3, 0, text = "> 50-DMA", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
-    table.cell(themesTable, 4, 0, text = "Near 52W high", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
+    table.cell(themesTable, 4, 0, text = "Near " + TH_HIGHW + "W high", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     table.cell(themesTable, 5, 0, text = "Med RS", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     table.cell(themesTable, 6, 0, text = "Steam", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     if tN == 0
-        table.cell(themesTable, 0, 1, text = "No group Improving or Weakening", text_color = thGrey, text_size = themesSize, bgcolor = thBg, text_halign = text.align_left)
+        table.cell(themesTable, 0, 1, text = "No group Improving, Weakening or moving " + str.tostring(themesMoveInput) + "+ places", text_color = thGrey, text_size = themesSize, bgcolor = thBg, text_halign = text.align_left)
         for c = 1 to 6
             table.cell(themesTable, c, 1, text = "", bgcolor = thBg)
     else
@@ -552,6 +556,6 @@ if barstate.islast and showThemesInput and str.length(TH_DATA) > 0
             table.cell(themesTable, 5, i + 1, text = array.get(tMed, i), text_color = color.white, text_size = themesSize, bgcolor = bg, text_halign = text.align_right)
             table.cell(themesTable, 6, i + 1, text = array.get(tSteam, i), text_color = array.get(tScol, i), text_size = themesSize, bgcolor = bg)
     int footRow = 1 + math.max(tN, 1)
-    table.cell(themesTable, 0, footRow, text = themesAllInput ? "* only 1-2 stocks: noisy" : "Showing Improving / Weakening + this chart's group", text_color = thGrey, text_size = themesSize, bgcolor = thBg, text_halign = text.align_left)
+    table.cell(themesTable, 0, footRow, text = themesAllInput ? "* only 1-2 stocks: noisy" : "Showing Improving / Weakening, rank moves of " + str.tostring(themesMoveInput) + "+ places, and this chart's group", text_color = thGrey, text_size = themesSize, bgcolor = thBg, text_halign = text.align_left)
     for c = 1 to 6
         table.cell(themesTable, c, footRow, text = "", bgcolor = thBg)
