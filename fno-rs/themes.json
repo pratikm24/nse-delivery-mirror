@@ -8,8 +8,8 @@
  "high_window_weeks": 26,
  "rank_by": "median 3M RS",
  "corporate_actions_source": "NSE (fetched this run)",
- "corporate_actions_fetched_upto": "2026-12-15",
- "generated": "2026-12-15T19:28:41+05:30",
+ "corporate_actions_fetched_upto": "2026-12-16",
+ "generated": "2026-12-16T12:18:09+05:30",
  "now": {
   "General Industrials": {
    "avg_ret3m": -0.0314479194452156,
