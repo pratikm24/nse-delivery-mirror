@@ -1,1 +1,1 @@
-2026-12-06 changed: +ACUTAAS (Pharmaceuticals & Biotechnology), +APARINDS (Consumer Durables), -IEX, -IREDA
+2026-12-18 ok: no change (218 stocks, expiry 2026-12-29)
