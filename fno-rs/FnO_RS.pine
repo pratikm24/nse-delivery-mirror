@@ -21,7 +21,7 @@ indicator("India FnO Badge + RS", shorttitle = "FnO RS", overlay = true, dynamic
 // PINE SCREENER: the script outputs plots (RS now, RS last week, RS change, sector RS now/last week/change)
 // so it can be used as a screener filter. Plots are hidden from the chart pane (Data Window / status line only).
 //
-// Generated 2026-12-18 | 3M data as of 2026-12-18 (previous week: 2026-12-11)
+// Generated 2026-12-21 | 3M data as of 2026-12-18 (previous week: 2026-12-11)
 
 f_ist(int t) =>
     na(t) ? "n/a" : str.format_time(t, "dd MMM yyyy", "Asia/Kolkata")
@@ -479,6 +479,7 @@ if barstate.islast and showThemesInput and str.length(TH_DATA) > 0
     string[] tNh = array.new_string()
     color[] tNhCol = array.new_color()
     string[] tMed = array.new_string()
+    int[] tCnt = array.new_int()
     string[] tSteam = array.new_string()
     color[] tScol = array.new_color()
     bool[] tMine = array.new_bool()
@@ -513,6 +514,7 @@ if barstate.islast and showThemesInput and str.length(TH_DATA) > 0
             bool mine = nm == mySector
             if themesAllInput or improving or weakening or rankMoved or mine
                 array.push(tName, nm + (cnt <= 2 ? " *" : ""))
+                array.push(tCnt, cnt)
                 array.push(tVerdict, verdict)
                 array.push(tVcol, improving ? thGreen : weakening ? thRed : flat ? thGrey : color.white)
                 array.push(tRank, (na(r5) ? "" : str.tostring(r5) + " → ") + str.tostring(rNow))
@@ -530,11 +532,12 @@ if barstate.islast and showThemesInput and str.length(TH_DATA) > 0
     bool thStale = (timenow - thAsofTs) / 86400000.0 > themesStaleInput
     if not na(themesTable)
         table.delete(themesTable)
-    themesTable := table.new(themesPosition, 7, 2 + math.max(tN, 1), force_overlay = true)
+    themesTable := table.new(themesPosition, 8, 2 + math.max(tN, 1), force_overlay = true)
     color thHdr = color.new(#131722, 10)
     color thBg = color.new(#131722, 25)
     string thTip = "Daily scan of the " + str.tostring(TH_GROUPS) + " F&O sectors. Latest session " + TH_ASOF + ", compared with " + TH_D5 + " (5 sessions earlier); steam check vs " + TH_D2 + " (2 sessions earlier).\nRank 1 = highest " + TH_RANKBY + ".\nNear " + TH_HIGHW + "W high = close within 10% of the " + TH_HIGHW + "-week high.\nMedian RS = median 3M RS (1-99, daily) of the group's stocks.\nImproving = rank up " + str.tostring(themesMoveInput) + "+ places AND both breadth columns up. Weakening = the reverse. Steady = nothing changed. Else Mixed.\nSteam check: Holding = neither breadth column fell vs 2 sessions ago; Fading = one fell.\n* = only 1-2 stocks, noisy."
     table.cell(themesTable, 0, 0, text = "Strong themes  " + str.format_time(thAsofTs, "dd MMM", "Asia/Kolkata") + (thStale ? " ⚠" : ""), text_color = thStale ? thAmber : color.white, text_size = themesSize, bgcolor = thHdr, text_halign = text.align_left, tooltip = thTip)
+    table.cell(themesTable, 7, 0, text = "Stocks", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     table.cell(themesTable, 1, 0, text = "Verdict", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     table.cell(themesTable, 2, 0, text = "Rank of " + str.tostring(TH_GROUPS) + " (5d → now)", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     table.cell(themesTable, 3, 0, text = "> 50-DMA", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
@@ -543,7 +546,7 @@ if barstate.islast and showThemesInput and str.length(TH_DATA) > 0
     table.cell(themesTable, 6, 0, text = "Steam", text_color = thGrey, text_size = themesSize, bgcolor = thHdr)
     if tN == 0
         table.cell(themesTable, 0, 1, text = "No group Improving, Weakening or moving " + str.tostring(themesMoveInput) + "+ places", text_color = thGrey, text_size = themesSize, bgcolor = thBg, text_halign = text.align_left)
-        for c = 1 to 6
+        for c = 1 to 7
             table.cell(themesTable, c, 1, text = "", bgcolor = thBg)
     else
         for i = 0 to tN - 1
@@ -555,7 +558,8 @@ if barstate.islast and showThemesInput and str.length(TH_DATA) > 0
             table.cell(themesTable, 4, i + 1, text = array.get(tNh, i), text_color = array.get(tNhCol, i), text_size = themesSize, bgcolor = bg, text_halign = text.align_right)
             table.cell(themesTable, 5, i + 1, text = array.get(tMed, i), text_color = color.white, text_size = themesSize, bgcolor = bg, text_halign = text.align_right)
             table.cell(themesTable, 6, i + 1, text = array.get(tSteam, i), text_color = array.get(tScol, i), text_size = themesSize, bgcolor = bg)
+            table.cell(themesTable, 7, i + 1, text = str.tostring(array.get(tCnt, i)), text_color = color.white, text_size = themesSize, bgcolor = bg, text_halign = text.align_right)
     int footRow = 1 + math.max(tN, 1)
     table.cell(themesTable, 0, footRow, text = themesAllInput ? "* only 1-2 stocks: noisy" : "Showing Improving / Weakening, rank moves of " + str.tostring(themesMoveInput) + "+ places, and this chart's group", text_color = thGrey, text_size = themesSize, bgcolor = thBg, text_halign = text.align_left)
-    for c = 1 to 6
+    for c = 1 to 7
         table.cell(themesTable, c, footRow, text = "", bgcolor = thBg)
