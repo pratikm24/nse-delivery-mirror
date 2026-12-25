@@ -1,275 +1,275 @@
 {
- "data_date": "2026-12-18",
- "ref_date": "2026-09-18",
- "prev_data_date": "2026-12-11",
- "prev_ref_date": "2026-09-11",
- "ranked": 216,
+ "data_date": "2026-12-25",
+ "ref_date": "2026-09-25",
+ "prev_data_date": "2026-12-18",
+ "prev_ref_date": "2026-09-18",
+ "ranked": 215,
  "universe": 218,
  "sectors": {
   "General Industrials": {
-   "avg_ret3m": -5.77,
-   "rs": 14,
+   "avg_ret3m": -5.46,
+   "rs": 19,
    "stocks_used": 18,
-   "rs_prev": 10
+   "rs_prev": 14
   },
   "Banking and Finance": {
-   "avg_ret3m": 4.59,
-   "rs": 72,
+   "avg_ret3m": 3.63,
+   "rs": 77,
    "stocks_used": 50,
    "rs_prev": 72
   },
   "Cement and Construction": {
-   "avg_ret3m": -2.57,
-   "rs": 32,
+   "avg_ret3m": -4.28,
+   "rs": 28,
    "stocks_used": 8,
    "rs_prev": 32
   },
   "Realty": {
-   "avg_ret3m": 12.6,
+   "avg_ret3m": 7.25,
    "rs": 95,
    "stocks_used": 6,
    "rs_prev": 95
   },
   "FMCG": {
-   "avg_ret3m": 0.34,
-   "rs": 46,
+   "avg_ret3m": -3.87,
+   "rs": 37,
    "stocks_used": 8,
-   "rs_prev": 68
+   "rs_prev": 46
   },
   "Consumer Durables": {
-   "avg_ret3m": -6.37,
+   "avg_ret3m": -9.67,
    "rs": 10,
    "stocks_used": 15,
-   "rs_prev": 14
+   "rs_prev": 10
   },
   "Software & Services": {
-   "avg_ret3m": 4.81,
-   "rs": 81,
+   "avg_ret3m": 7.04,
+   "rs": 90,
    "stocks_used": 14,
    "rs_prev": 81
   },
   "Automobiles & Auto Components": {
-   "avg_ret3m": 6.87,
-   "rs": 90,
-   "stocks_used": 16,
-   "rs_prev": 86
+   "avg_ret3m": 6.08,
+   "rs": 86,
+   "stocks_used": 15,
+   "rs_prev": 90
   },
   "Oil & Gas": {
-   "avg_ret3m": 1.67,
-   "rs": 54,
+   "avg_ret3m": 1.86,
+   "rs": 59,
    "stocks_used": 7,
-   "rs_prev": 63
+   "rs_prev": 54
   },
   "Utilities": {
-   "avg_ret3m": -3.96,
+   "avg_ret3m": -4.75,
    "rs": 23,
    "stocks_used": 10,
    "rs_prev": 23
   },
   "Metals & Mining": {
-   "avg_ret3m": -10.08,
+   "avg_ret3m": -13.08,
    "rs": 5,
    "stocks_used": 11,
    "rs_prev": 5
   },
   "Retailing": {
-   "avg_ret3m": 0.99,
+   "avg_ret3m": -0.54,
    "rs": 50,
    "stocks_used": 7,
    "rs_prev": 50
   },
   "Diversified": {
-   "avg_ret3m": 0.12,
-   "rs": 41,
+   "avg_ret3m": 3.01,
+   "rs": 63,
    "stocks_used": 2,
-   "rs_prev": 46
+   "rs_prev": 41
   },
   "Telecom Services": {
-   "avg_ret3m": -5.59,
-   "rs": 19,
+   "avg_ret3m": -6.24,
+   "rs": 14,
    "stocks_used": 3,
    "rs_prev": 19
   },
   "Healthcare": {
-   "avg_ret3m": 3.38,
-   "rs": 68,
+   "avg_ret3m": 3.44,
+   "rs": 72,
    "stocks_used": 4,
-   "rs_prev": 54
+   "rs_prev": 68
   },
   "Chemicals & Petrochemicals": {
-   "avg_ret3m": -1.7,
-   "rs": 37,
+   "avg_ret3m": -3.8,
+   "rs": 41,
    "stocks_used": 5,
-   "rs_prev": 41
+   "rs_prev": 37
   },
   "Pharmaceuticals & Biotechnology": {
-   "avg_ret3m": 18.53,
+   "avg_ret3m": 17.21,
    "rs": 99,
    "stocks_used": 14,
    "rs_prev": 99
   },
   "Textiles Apparels & Accessories": {
-   "avg_ret3m": 1.68,
-   "rs": 59,
+   "avg_ret3m": 0.41,
+   "rs": 54,
    "stocks_used": 3,
-   "rs_prev": 37
+   "rs_prev": 59
   },
   "Hotels Restaurants & Tourism": {
-   "avg_ret3m": 4.67,
-   "rs": 77,
+   "avg_ret3m": 3.1,
+   "rs": 68,
    "stocks_used": 2,
-   "rs_prev": 90
+   "rs_prev": 77
   },
   "Transportation": {
-   "avg_ret3m": -3.6,
-   "rs": 28,
+   "avg_ret3m": -3.91,
+   "rs": 32,
    "stocks_used": 5,
    "rs_prev": 28
   },
   "Food, Beverages & Tobacco": {
-   "avg_ret3m": 2.93,
-   "rs": 63,
+   "avg_ret3m": -1.43,
+   "rs": 46,
    "stocks_used": 6,
-   "rs_prev": 77
+   "rs_prev": 63
   },
   "Commercial Services & Supplies": {
-   "avg_ret3m": -21.0,
+   "avg_ret3m": -21.59,
    "rs": 1,
    "stocks_used": 1,
    "rs_prev": 1
   },
   "Fertilizers": {
-   "avg_ret3m": 6.03,
-   "rs": 86,
+   "avg_ret3m": 5.51,
+   "rs": 81,
    "stocks_used": 1,
-   "rs_prev": 59
+   "rs_prev": 86
   }
  },
- "generated": "2026-12-18T23:44:29+05:30",
+ "generated": "2026-12-26T00:57:59+05:30",
  "stocks": {
   "360ONE": {
    "sector": "Banking and Finance",
-   "ret3m": 17.88,
-   "rs": 86,
-   "sector_rs": 79,
+   "ret3m": 14.98,
+   "rs": 84,
+   "sector_rs": 77,
    "flag": null,
-   "rs_prev": 80
+   "rs_prev": 86
   },
   "ABB": {
    "sector": "General Industrials",
-   "ret3m": 3.26,
-   "rs": 53,
-   "sector_rs": 70,
+   "ret3m": 7.34,
+   "rs": 67,
+   "sector_rs": 82,
    "flag": null,
-   "rs_prev": 51
+   "rs_prev": 53
   },
   "ABCAPITAL": {
    "sector": "Diversified",
-   "ret3m": -0.17,
-   "rs": 47,
-   "sector_rs": 1,
+   "ret3m": 3.04,
+   "rs": 59,
+   "sector_rs": 99,
    "flag": null,
-   "rs_prev": 60
+   "rs_prev": 47
   },
   "ACUTAAS": {
    "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 23.64,
-   "rs": 91,
-   "sector_rs": 76,
+   "ret3m": 38.73,
+   "rs": 97,
+   "sector_rs": 91,
    "flag": null,
-   "rs_prev": 93
+   "rs_prev": 91
   },
   "ADANIENSOL": {
    "sector": "Utilities",
-   "ret3m": -8.43,
-   "rs": 28,
-   "sector_rs": 23,
+   "ret3m": -6.01,
+   "rs": 34,
+   "sector_rs": 34,
    "flag": null,
-   "rs_prev": 37
+   "rs_prev": 28
   },
   "ADANIENT": {
    "sector": "Commercial Services & Supplies",
-   "ret3m": -21.0,
-   "rs": 6,
+   "ret3m": -21.59,
+   "rs": 7,
    "sector_rs": 50,
    "flag": null,
    "rs_prev": 6
   },
   "ADANIGREEN": {
    "sector": "Utilities",
-   "ret3m": -15.86,
+   "ret3m": -17.31,
    "rs": 12,
    "sector_rs": 1,
    "flag": null,
-   "rs_prev": 24
+   "rs_prev": 12
   },
   "ADANIPORTS": {
    "sector": "Transportation",
-   "ret3m": 0.08,
-   "rs": 47,
+   "ret3m": 0.52,
+   "rs": 52,
    "sector_rs": 50,
    "flag": null,
-   "rs_prev": 64
+   "rs_prev": 47
   },
   "ADANIPOWER": {
    "sector": "Utilities",
-   "ret3m": -7.98,
-   "rs": 30,
-   "sector_rs": 34,
+   "ret3m": -5.8,
+   "rs": 35,
+   "sector_rs": 45,
    "flag": null,
-   "rs_prev": 21
+   "rs_prev": 30
   },
   "ALKEM": {
    "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": -1.35,
-   "rs": 43,
+   "ret3m": 0.03,
+   "rs": 50,
    "sector_rs": 1,
    "flag": null,
-   "rs_prev": 48
+   "rs_prev": 43
   },
   "AMBER": {
    "sector": "Consumer Durables",
-   "ret3m": -8.56,
+   "ret3m": -8.88,
    "rs": 28,
    "sector_rs": 43,
    "flag": null,
-   "rs_prev": 32
+   "rs_prev": 28
   },
   "AMBUJACEM": {
    "sector": "Cement and Construction",
-   "ret3m": -12.18,
-   "rs": 21,
-   "sector_rs": 29,
+   "ret3m": -14.56,
+   "rs": 17,
+   "sector_rs": 1,
    "flag": null,
-   "rs_prev": 31
+   "rs_prev": 21
   },
   "ANANDRATHI": {
    "sector": "Banking and Finance",
-   "ret3m": 13.93,
-   "rs": 79,
-   "sector_rs": 75,
+   "ret3m": 16.61,
+   "rs": 86,
+   "sector_rs": 79,
    "flag": null,
-   "rs_prev": 72
+   "rs_prev": 79
   },
   "ANGELONE": {
    "sector": "Banking and Finance",
-   "ret3m": 34.64,
-   "rs": 97,
-   "sector_rs": 99,
+   "ret3m": 30.43,
+   "rs": 95,
+   "sector_rs": 97,
    "flag": null,
-   "rs_prev": 95
+   "rs_prev": 97
   },
   "APARINDS": {
    "sector": "Consumer Durables",
-   "ret3m": -14.56,
-   "rs": 15,
+   "ret3m": -15.84,
+   "rs": 14,
    "sector_rs": 29,
    "flag": null,
-   "rs_prev": 11
+   "rs_prev": 15
   },
   "APLAPOLLO": {
    "sector": "Metals & Mining",
-   "ret3m": -27.29,
+   "ret3m": -27.76,
    "rs": 2,
    "sector_rs": 1,
    "flag": null,
@@ -277,423 +277,423 @@
   },
   "APOLLOHOSP": {
    "sector": "Healthcare",
-   "ret3m": 7.64,
-   "rs": 65,
-   "sector_rs": 66,
-   "flag": null,
-   "rs_prev": 63
-  },
-  "ASHOKLEY": {
-   "sector": "Automobiles & Auto Components",
-   "ret3m": -10.08,
-   "rs": 25,
-   "sector_rs": 21,
-   "flag": null,
-   "rs_prev": 29
-  },
-  "ASIANPAINT": {
-   "sector": "Consumer Durables",
-   "ret3m": 3.48,
-   "rs": 55,
-   "sector_rs": 78,
-   "flag": null,
-   "rs_prev": 61
-  },
-  "ASTRAL": {
-   "sector": "General Industrials",
-   "ret3m": -14.46,
-   "rs": 16,
-   "sector_rs": 30,
-   "flag": null,
-   "rs_prev": 13
-  },
-  "ATHERENERG": {
-   "sector": "Automobiles & Auto Components",
-   "ret3m": 34.15,
-   "rs": 97,
-   "sector_rs": 92,
-   "flag": null,
-   "rs_prev": 89
-  },
-  "AUBANK": {
-   "sector": "Banking and Finance",
-   "ret3m": -9.47,
-   "rs": 25,
-   "sector_rs": 21,
-   "flag": null,
-   "rs_prev": 23
-  },
-  "AUROPHARMA": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 11.27,
-   "rs": 72,
-   "sector_rs": 24,
-   "flag": null,
-   "rs_prev": 77
-  },
-  "AXISBANK": {
-   "sector": "Banking and Finance",
-   "ret3m": 11.81,
-   "rs": 73,
-   "sector_rs": 69,
-   "flag": null,
-   "rs_prev": 84
-  },
-  "BAJAJ-AUTO": {
-   "sector": "Automobiles & Auto Components",
-   "ret3m": -9.31,
-   "rs": 26,
-   "sector_rs": 27,
-   "flag": null,
-   "rs_prev": 20
-  },
-  "BAJAJFINSV": {
-   "sector": "Diversified",
-   "ret3m": 0.41,
-   "rs": 48,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 40
-  },
-  "BAJFINANCE": {
-   "sector": "Banking and Finance",
-   "ret3m": 4.59,
-   "rs": 58,
-   "sector_rs": 53,
-   "flag": null,
-   "rs_prev": 63
-  },
-  "BANDHANBNK": {
-   "sector": "Banking and Finance",
-   "ret3m": -11.78,
-   "rs": 22,
-   "sector_rs": 17,
-   "flag": null,
-   "rs_prev": 19
-  },
-  "BANKBARODA": {
-   "sector": "Banking and Finance",
-   "ret3m": 28.97,
-   "rs": 95,
-   "sector_rs": 93,
-   "flag": null,
-   "rs_prev": 94
-  },
-  "BANKINDIA": {
-   "sector": "Banking and Finance",
-   "ret3m": 22.85,
-   "rs": 89,
-   "sector_rs": 85,
-   "flag": null,
-   "rs_prev": 96
-  },
-  "BDL": {
-   "sector": "General Industrials",
-   "ret3m": -6.87,
-   "rs": 31,
-   "sector_rs": 41,
-   "flag": null,
-   "rs_prev": 35
-  },
-  "BEL": {
-   "sector": "General Industrials",
-   "ret3m": 6.59,
-   "rs": 63,
-   "sector_rs": 82,
-   "flag": null,
-   "rs_prev": 57
-  },
-  "BHARATFORG": {
-   "sector": "General Industrials",
-   "ret3m": -2.43,
-   "rs": 40,
-   "sector_rs": 59,
-   "flag": null,
-   "rs_prev": 41
-  },
-  "BHARTIARTL": {
-   "sector": "Telecom Services",
-   "ret3m": 5.76,
-   "rs": 61,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 72
-  },
-  "BHEL": {
-   "sector": "General Industrials",
-   "ret3m": 3.38,
-   "rs": 54,
-   "sector_rs": 76,
-   "flag": null,
-   "rs_prev": 48
-  },
-  "BIOCON": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 12.99,
-   "rs": 77,
-   "sector_rs": 31,
-   "flag": null,
-   "rs_prev": 58
-  },
-  "BLUESTARCO": {
-   "sector": "Consumer Durables",
-   "ret3m": 16.22,
-   "rs": 83,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 76
-  },
-  "BOSCHLTD": {
-   "sector": "Automobiles & Auto Components",
-   "ret3m": 25.74,
-   "rs": 93,
-   "sector_rs": 86,
-   "flag": null,
-   "rs_prev": 84
-  },
-  "BPCL": {
-   "sector": "Oil & Gas",
-   "ret3m": -5.35,
-   "rs": 34,
+   "ret3m": 6.4,
+   "rs": 66,
    "sector_rs": 34,
-   "flag": null,
-   "rs_prev": 46
-  },
-  "BRITANNIA": {
-   "sector": "FMCG",
-   "ret3m": -2.0,
-   "rs": 42,
-   "sector_rs": 43,
-   "flag": null,
-   "rs_prev": 46
-  },
-  "BSE": {
-   "sector": "Banking and Finance",
-   "ret3m": 32.17,
-   "rs": 96,
-   "sector_rs": 97,
-   "flag": null,
-   "rs_prev": 88
-  },
-  "CAMS": {
-   "sector": "Software & Services",
-   "ret3m": 5.35,
-   "rs": 60,
-   "sector_rs": 46,
-   "flag": null,
-   "rs_prev": 54
-  },
-  "CANBK": {
-   "sector": "Banking and Finance",
-   "ret3m": 4.66,
-   "rs": 59,
-   "sector_rs": 55,
-   "flag": null,
-   "rs_prev": 71
-  },
-  "CDSL": {
-   "sector": "Banking and Finance",
-   "ret3m": 1.89,
-   "rs": 51,
-   "sector_rs": 45,
-   "flag": null,
-   "rs_prev": 53
-  },
-  "CGPOWER": {
-   "sector": "General Industrials",
-   "ret3m": -10.09,
-   "rs": 24,
-   "sector_rs": 36,
-   "flag": null,
-   "rs_prev": 13
-  },
-  "CHOLAFIN": {
-   "sector": "Banking and Finance",
-   "ret3m": -2.19,
-   "rs": 41,
-   "sector_rs": 37,
-   "flag": null,
-   "rs_prev": 37
-  },
-  "CIPLA": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 13.98,
-   "rs": 79,
-   "sector_rs": 39,
-   "flag": null,
-   "rs_prev": 70
-  },
-  "COALINDIA": {
-   "sector": "Metals & Mining",
-   "ret3m": -5.31,
-   "rs": 35,
-   "sector_rs": 79,
-   "flag": null,
-   "rs_prev": 26
-  },
-  "COCHINSHIP": {
-   "sector": "Transportation",
-   "ret3m": -21.71,
-   "rs": 4,
-   "sector_rs": 1,
-   "flag": null,
-   "rs_prev": 8
-  },
-  "COFORGE": {
-   "sector": "Software & Services",
-   "ret3m": 26.56,
-   "rs": 94,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 90
-  },
-  "COLPAL": {
-   "sector": "FMCG",
-   "ret3m": -10.57,
-   "rs": 24,
-   "sector_rs": 15,
-   "flag": null,
-   "rs_prev": 36
-  },
-  "CONCOR": {
-   "sector": "Transportation",
-   "ret3m": -20.26,
-   "rs": 6,
-   "sector_rs": 26,
-   "flag": null,
-   "rs_prev": 7
-  },
-  "COROMANDEL": {
-   "sector": "Fertilizers",
-   "ret3m": 6.03,
-   "rs": 62,
-   "sector_rs": 50,
-   "flag": null,
-   "rs_prev": 56
-  },
-  "CROMPTON": {
-   "sector": "Consumer Durables",
-   "ret3m": -4.31,
-   "rs": 37,
-   "sector_rs": 57,
-   "flag": null,
-   "rs_prev": 15
-  },
-  "CUB": {
-   "sector": "Banking and Finance",
-   "ret3m": -11.36,
-   "rs": 23,
-   "sector_rs": 19,
-   "flag": null,
-   "rs_prev": 23
-  },
-  "CUMMINSIND": {
-   "sector": "General Industrials",
-   "ret3m": -16.63,
-   "rs": 11,
-   "sector_rs": 18,
-   "flag": null,
-   "rs_prev": 11
-  },
-  "DABUR": {
-   "sector": "FMCG",
-   "ret3m": -0.3,
-   "rs": 46,
-   "sector_rs": 57,
    "flag": null,
    "rs_prev": 65
   },
-  "DATAPATTNS": {
+  "ASHOKLEY": {
+   "sector": "Automobiles & Auto Components",
+   "ret3m": -11.67,
+   "rs": 24,
+   "sector_rs": 22,
+   "flag": null,
+   "rs_prev": 25
+  },
+  "ASIANPAINT": {
+   "sector": "Consumer Durables",
+   "ret3m": 1.06,
+   "rs": 55,
+   "sector_rs": 85,
+   "flag": null,
+   "rs_prev": 55
+  },
+  "ASTRAL": {
    "sector": "General Industrials",
-   "ret3m": 12.89,
-   "rs": 76,
-   "sector_rs": 93,
+   "ret3m": -19.09,
+   "rs": 9,
+   "sector_rs": 13,
    "flag": null,
-   "rs_prev": 39
+   "rs_prev": 16
   },
-  "DELHIVERY": {
-   "sector": "Transportation",
-   "ret3m": 10.44,
-   "rs": 71,
-   "sector_rs": 74,
-   "flag": null,
-   "rs_prev": 64
-  },
-  "DIVISLAB": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 34.99,
+  "ATHERENERG": {
+   "sector": "Automobiles & Auto Components",
+   "ret3m": 44.33,
    "rs": 98,
+   "sector_rs": 92,
+   "flag": null,
+   "rs_prev": 97
+  },
+  "AUBANK": {
+   "sector": "Banking and Finance",
+   "ret3m": -6.48,
+   "rs": 32,
+   "sector_rs": 27,
+   "flag": null,
+   "rs_prev": 25
+  },
+  "AUROPHARMA": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 12.65,
+   "rs": 81,
+   "sector_rs": 54,
+   "flag": null,
+   "rs_prev": 72
+  },
+  "AXISBANK": {
+   "sector": "Banking and Finance",
+   "ret3m": 13.98,
+   "rs": 83,
+   "sector_rs": 75,
+   "flag": null,
+   "rs_prev": 73
+  },
+  "BAJAJ-AUTO": {
+   "sector": "Automobiles & Auto Components",
+   "ret3m": -7.94,
+   "rs": 29,
+   "sector_rs": 29,
+   "flag": null,
+   "rs_prev": 26
+  },
+  "BAJAJFINSV": {
+   "sector": "Diversified",
+   "ret3m": 2.98,
+   "rs": 58,
+   "sector_rs": 1,
+   "flag": null,
+   "rs_prev": 48
+  },
+  "BAJFINANCE": {
+   "sector": "Banking and Finance",
+   "ret3m": 7.83,
+   "rs": 68,
+   "sector_rs": 61,
+   "flag": null,
+   "rs_prev": 58
+  },
+  "BANDHANBNK": {
+   "sector": "Banking and Finance",
+   "ret3m": -18.59,
+   "rs": 10,
+   "sector_rs": 3,
+   "flag": null,
+   "rs_prev": 22
+  },
+  "BANKBARODA": {
+   "sector": "Banking and Finance",
+   "ret3m": 25.18,
+   "rs": 94,
    "sector_rs": 91,
    "flag": null,
-   "rs_prev": 98
+   "rs_prev": 95
   },
-  "DIXON": {
-   "sector": "Consumer Durables",
-   "ret3m": -0.48,
-   "rs": 45,
-   "sector_rs": 71,
+  "BANKINDIA": {
+   "sector": "Banking and Finance",
+   "ret3m": 17.59,
+   "rs": 88,
+   "sector_rs": 83,
    "flag": null,
-   "rs_prev": 28
+   "rs_prev": 89
   },
-  "DLF": {
-   "sector": "Realty",
-   "ret3m": 23.07,
-   "rs": 90,
+  "BDL": {
+   "sector": "General Industrials",
+   "ret3m": -1.77,
+   "rs": 46,
+   "sector_rs": 59,
+   "flag": null,
+   "rs_prev": 31
+  },
+  "BEL": {
+   "sector": "General Industrials",
+   "ret3m": 4.79,
+   "rs": 62,
+   "sector_rs": 76,
+   "flag": null,
+   "rs_prev": 63
+  },
+  "BHARATFORG": {
+   "sector": "General Industrials",
+   "ret3m": -8.32,
+   "rs": 28,
+   "sector_rs": 41,
+   "flag": null,
+   "rs_prev": 40
+  },
+  "BHARTIARTL": {
+   "sector": "Telecom Services",
+   "ret3m": 8.66,
+   "rs": 72,
    "sector_rs": 99,
    "flag": null,
-   "rs_prev": 91
+   "rs_prev": 61
   },
-  "DMART": {
-   "sector": "Retailing",
-   "ret3m": -5.25,
-   "rs": 35,
+  "BHEL": {
+   "sector": "General Industrials",
+   "ret3m": 7.79,
+   "rs": 68,
+   "sector_rs": 87,
+   "flag": null,
+   "rs_prev": 54
+  },
+  "BIOCON": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 9.62,
+   "rs": 74,
+   "sector_rs": 31,
+   "flag": null,
+   "rs_prev": 77
+  },
+  "BLUESTARCO": {
+   "sector": "Consumer Durables",
+   "ret3m": 3.19,
+   "rs": 59,
+   "sector_rs": 92,
+   "flag": null,
+   "rs_prev": 83
+  },
+  "BOSCHLTD": {
+   "sector": "Automobiles & Auto Components",
+   "ret3m": -93.99,
+   "rs": null,
+   "sector_rs": null,
+   "flag": "2026-12-23: Bonus 3:1; 2026-12-23: Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+   "rs_prev": 93
+  },
+  "BPCL": {
+   "sector": "Oil & Gas",
+   "ret3m": -5.41,
+   "rs": 37,
    "sector_rs": 34,
    "flag": null,
    "rs_prev": 34
   },
-  "DRREDDY": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 16.94,
-   "rs": 84,
-   "sector_rs": 54,
+  "BRITANNIA": {
+   "sector": "FMCG",
+   "ret3m": -4.98,
+   "rs": 38,
+   "sector_rs": 43,
    "flag": null,
-   "rs_prev": 83
+   "rs_prev": 42
   },
-  "EICHERMOT": {
-   "sector": "Automobiles & Auto Components",
-   "ret3m": 11.91,
-   "rs": 74,
+  "BSE": {
+   "sector": "Banking and Finance",
+   "ret3m": 33.2,
+   "rs": 96,
+   "sector_rs": 99,
+   "flag": null,
+   "rs_prev": 96
+  },
+  "CAMS": {
+   "sector": "Software & Services",
+   "ret3m": 1.86,
+   "rs": 56,
+   "sector_rs": 31,
+   "flag": null,
+   "rs_prev": 60
+  },
+  "CANBK": {
+   "sector": "Banking and Finance",
+   "ret3m": -1.0,
+   "rs": 49,
+   "sector_rs": 39,
+   "flag": null,
+   "rs_prev": 59
+  },
+  "CDSL": {
+   "sector": "Banking and Finance",
+   "ret3m": 3.79,
+   "rs": 60,
+   "sector_rs": 49,
+   "flag": null,
+   "rs_prev": 51
+  },
+  "CGPOWER": {
+   "sector": "General Industrials",
+   "ret3m": -12.2,
+   "rs": 23,
+   "sector_rs": 36,
+   "flag": null,
+   "rs_prev": 24
+  },
+  "CHOLAFIN": {
+   "sector": "Banking and Finance",
+   "ret3m": 4.84,
+   "rs": 63,
+   "sector_rs": 53,
+   "flag": null,
+   "rs_prev": 41
+  },
+  "CIPLA": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 9.78,
+   "rs": 75,
+   "sector_rs": 39,
+   "flag": null,
+   "rs_prev": 79
+  },
+  "COALINDIA": {
+   "sector": "Metals & Mining",
+   "ret3m": -10.11,
+   "rs": 26,
    "sector_rs": 60,
    "flag": null,
-   "rs_prev": 71
+   "rs_prev": 35
   },
-  "ENRIN": {
-   "sector": "Utilities",
-   "ret3m": 6.23,
-   "rs": 63,
-   "sector_rs": 88,
+  "COCHINSHIP": {
+   "sector": "Transportation",
+   "ret3m": -22.66,
+   "rs": 5,
+   "sector_rs": 1,
    "flag": null,
-   "rs_prev": 66
+   "rs_prev": 4
   },
-  "ETERNAL": {
-   "sector": "Retailing",
-   "ret3m": 25.52,
+  "COFORGE": {
+   "sector": "Software & Services",
+   "ret3m": 22.2,
    "rs": 92,
    "sector_rs": 99,
    "flag": null,
    "rs_prev": 94
   },
+  "COLPAL": {
+   "sector": "FMCG",
+   "ret3m": -13.88,
+   "rs": 17,
+   "sector_rs": 15,
+   "flag": null,
+   "rs_prev": 24
+  },
+  "CONCOR": {
+   "sector": "Transportation",
+   "ret3m": -13.33,
+   "rs": 19,
+   "sector_rs": 26,
+   "flag": null,
+   "rs_prev": 6
+  },
+  "COROMANDEL": {
+   "sector": "Fertilizers",
+   "ret3m": 5.51,
+   "rs": 65,
+   "sector_rs": 50,
+   "flag": null,
+   "rs_prev": 62
+  },
+  "CROMPTON": {
+   "sector": "Consumer Durables",
+   "ret3m": -1.19,
+   "rs": 47,
+   "sector_rs": 71,
+   "flag": null,
+   "rs_prev": 37
+  },
+  "CUB": {
+   "sector": "Banking and Finance",
+   "ret3m": -12.73,
+   "rs": 21,
+   "sector_rs": 11,
+   "flag": null,
+   "rs_prev": 23
+  },
+  "CUMMINSIND": {
+   "sector": "General Industrials",
+   "ret3m": -14.67,
+   "rs": 16,
+   "sector_rs": 30,
+   "flag": null,
+   "rs_prev": 11
+  },
+  "DABUR": {
+   "sector": "FMCG",
+   "ret3m": -1.37,
+   "rs": 47,
+   "sector_rs": 71,
+   "flag": null,
+   "rs_prev": 46
+  },
+  "DATAPATTNS": {
+   "sector": "General Industrials",
+   "ret3m": 18.26,
+   "rs": 88,
+   "sector_rs": 93,
+   "flag": null,
+   "rs_prev": 76
+  },
+  "DELHIVERY": {
+   "sector": "Transportation",
+   "ret3m": 8.62,
+   "rs": 71,
+   "sector_rs": 99,
+   "flag": null,
+   "rs_prev": 71
+  },
+  "DIVISLAB": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 34.4,
+   "rs": 96,
+   "sector_rs": 76,
+   "flag": null,
+   "rs_prev": 98
+  },
+  "DIXON": {
+   "sector": "Consumer Durables",
+   "ret3m": -7.51,
+   "rs": 30,
+   "sector_rs": 50,
+   "flag": null,
+   "rs_prev": 45
+  },
+  "DLF": {
+   "sector": "Realty",
+   "ret3m": 14.08,
+   "rs": 83,
+   "sector_rs": 79,
+   "flag": null,
+   "rs_prev": 90
+  },
+  "DMART": {
+   "sector": "Retailing",
+   "ret3m": -10.54,
+   "rs": 25,
+   "sector_rs": 34,
+   "flag": null,
+   "rs_prev": 35
+  },
+  "DRREDDY": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 10.7,
+   "rs": 77,
+   "sector_rs": 46,
+   "flag": null,
+   "rs_prev": 84
+  },
+  "EICHERMOT": {
+   "sector": "Automobiles & Auto Components",
+   "ret3m": 13.25,
+   "rs": 82,
+   "sector_rs": 71,
+   "flag": null,
+   "rs_prev": 74
+  },
+  "ENRIN": {
+   "sector": "Utilities",
+   "ret3m": 0.22,
+   "rs": 51,
+   "sector_rs": 77,
+   "flag": null,
+   "rs_prev": 63
+  },
+  "ETERNAL": {
+   "sector": "Retailing",
+   "ret3m": 21.54,
+   "rs": 92,
+   "sector_rs": 99,
+   "flag": null,
+   "rs_prev": 92
+  },
   "FEDERALBNK": {
    "sector": "Banking and Finance",
-   "ret3m": 3.08,
-   "rs": 53,
-   "sector_rs": 47,
+   "ret3m": 5.93,
+   "rs": 66,
+   "sector_rs": 57,
    "flag": null,
-   "rs_prev": 47
+   "rs_prev": 53
   },
   "FORCEMOT": {
    "sector": "Automobiles & Auto Components",
-   "ret3m": 44.7,
+   "ret3m": 52.55,
    "rs": 99,
    "sector_rs": 99,
    "flag": null,
@@ -701,187 +701,187 @@
   },
   "FORTIS": {
    "sector": "Healthcare",
-   "ret3m": 2.66,
-   "rs": 52,
-   "sector_rs": 34,
+   "ret3m": 8.32,
+   "rs": 70,
+   "sector_rs": 99,
    "flag": null,
-   "rs_prev": 42
+   "rs_prev": 52
   },
   "GAIL": {
    "sector": "Utilities",
-   "ret3m": 8.99,
-   "rs": 68,
+   "ret3m": 4.58,
+   "rs": 61,
+   "sector_rs": 99,
+   "flag": null,
+   "rs_prev": 68
+  },
+  "GLENMARK": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 38.35,
+   "rs": 97,
+   "sector_rs": 84,
+   "flag": null,
+   "rs_prev": 96
+  },
+  "GMRAIRPORT": {
+   "sector": "Cement and Construction",
+   "ret3m": -5.74,
+   "rs": 36,
+   "sector_rs": 43,
+   "flag": null,
+   "rs_prev": 34
+  },
+  "GODFRYPHLP": {
+   "sector": "Food, Beverages & Tobacco",
+   "ret3m": -17.68,
+   "rs": 12,
+   "sector_rs": 1,
+   "flag": null,
+   "rs_prev": 10
+  },
+  "GODREJCP": {
+   "sector": "FMCG",
+   "ret3m": -3.75,
+   "rs": 41,
+   "sector_rs": 57,
+   "flag": null,
+   "rs_prev": 49
+  },
+  "GODREJPROP": {
+   "sector": "Realty",
+   "ret3m": 4.7,
+   "rs": 62,
+   "sector_rs": 40,
+   "flag": null,
+   "rs_prev": 68
+  },
+  "GRASIM": {
+   "sector": "Cement and Construction",
+   "ret3m": -2.12,
+   "rs": 45,
+   "sector_rs": 71,
+   "flag": null,
+   "rs_prev": 40
+  },
+  "GVT&D": {
+   "sector": "General Industrials",
+   "ret3m": -5.42,
+   "rs": 36,
+   "sector_rs": 47,
+   "flag": null,
+   "rs_prev": 38
+  },
+  "HAL": {
+   "sector": "General Industrials",
+   "ret3m": 18.29,
+   "rs": 89,
    "sector_rs": 99,
    "flag": null,
    "rs_prev": 82
   },
-  "GLENMARK": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 32.65,
-   "rs": 96,
-   "sector_rs": 84,
-   "flag": null,
-   "rs_prev": 92
-  },
-  "GMRAIRPORT": {
-   "sector": "Cement and Construction",
-   "ret3m": -5.44,
-   "rs": 34,
-   "sector_rs": 43,
-   "flag": null,
-   "rs_prev": 42
-  },
-  "GODFRYPHLP": {
-   "sector": "Food, Beverages & Tobacco",
-   "ret3m": -17.94,
-   "rs": 10,
-   "sector_rs": 1,
-   "flag": null,
-   "rs_prev": 24
-  },
-  "GODREJCP": {
-   "sector": "FMCG",
-   "ret3m": 1.09,
-   "rs": 49,
-   "sector_rs": 71,
-   "flag": null,
-   "rs_prev": 56
-  },
-  "GODREJPROP": {
-   "sector": "Realty",
-   "ret3m": 9.08,
-   "rs": 68,
-   "sector_rs": 40,
-   "flag": null,
-   "rs_prev": 61
-  },
-  "GRASIM": {
-   "sector": "Cement and Construction",
-   "ret3m": -2.26,
-   "rs": 40,
-   "sector_rs": 57,
-   "flag": null,
-   "rs_prev": 37
-  },
-  "GVT&D": {
-   "sector": "General Industrials",
-   "ret3m": -3.38,
-   "rs": 38,
-   "sector_rs": 53,
-   "flag": null,
-   "rs_prev": 26
-  },
-  "HAL": {
-   "sector": "General Industrials",
-   "ret3m": 15.86,
-   "rs": 82,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 75
-  },
   "HAVELLS": {
    "sector": "Consumer Durables",
-   "ret3m": -5.25,
-   "rs": 36,
-   "sector_rs": 50,
+   "ret3m": -7.19,
+   "rs": 31,
+   "sector_rs": 57,
    "flag": null,
-   "rs_prev": 44
+   "rs_prev": 36
   },
   "HCLTECH": {
    "sector": "Software & Services",
-   "ret3m": 15.75,
-   "rs": 81,
-   "sector_rs": 76,
+   "ret3m": 10.81,
+   "rs": 77,
+   "sector_rs": 61,
    "flag": null,
-   "rs_prev": 96
+   "rs_prev": 81
   },
   "HDFCAMC": {
    "sector": "Banking and Finance",
-   "ret3m": 11.34,
-   "rs": 73,
-   "sector_rs": 65,
+   "ret3m": 10.18,
+   "rs": 76,
+   "sector_rs": 69,
    "flag": null,
    "rs_prev": 73
   },
   "HDFCBANK": {
    "sector": "Banking and Finance",
-   "ret3m": 19.9,
+   "ret3m": 16.88,
    "rs": 87,
    "sector_rs": 81,
    "flag": null,
-   "rs_prev": 90
+   "rs_prev": 87
   },
   "HDFCLIFE": {
    "sector": "Banking and Finance",
-   "ret3m": 8.3,
-   "rs": 67,
-   "sector_rs": 59,
+   "ret3m": 9.82,
+   "rs": 76,
+   "sector_rs": 67,
    "flag": null,
-   "rs_prev": 74
+   "rs_prev": 67
   },
   "HEROMOTOCO": {
    "sector": "Automobiles & Auto Components",
-   "ret3m": 0.99,
-   "rs": 49,
-   "sector_rs": 34,
+   "ret3m": -2.43,
+   "rs": 44,
+   "sector_rs": 36,
    "flag": null,
-   "rs_prev": 60
+   "rs_prev": 49
   },
   "HINDALCO": {
    "sector": "Metals & Mining",
-   "ret3m": -6.17,
-   "rs": 32,
-   "sector_rs": 70,
-   "flag": null,
-   "rs_prev": 28
-  },
-  "HINDPETRO": {
-   "sector": "Oil & Gas",
-   "ret3m": 9.47,
-   "rs": 69,
-   "sector_rs": 83,
-   "flag": null,
-   "rs_prev": 74
-  },
-  "HINDUNILVR": {
-   "sector": "FMCG",
-   "ret3m": 12.71,
-   "rs": 76,
-   "sector_rs": 85,
-   "flag": null,
-   "rs_prev": 77
-  },
-  "HINDZINC": {
-   "sector": "Metals & Mining",
-   "ret3m": -8.26,
-   "rs": 29,
-   "sector_rs": 60,
+   "ret3m": -5.88,
+   "rs": 35,
+   "sector_rs": 89,
    "flag": null,
    "rs_prev": 32
   },
+  "HINDPETRO": {
+   "sector": "Oil & Gas",
+   "ret3m": 12.02,
+   "rs": 79,
+   "sector_rs": 83,
+   "flag": null,
+   "rs_prev": 69
+  },
+  "HINDUNILVR": {
+   "sector": "FMCG",
+   "ret3m": 9.37,
+   "rs": 73,
+   "sector_rs": 85,
+   "flag": null,
+   "rs_prev": 76
+  },
+  "HINDZINC": {
+   "sector": "Metals & Mining",
+   "ret3m": -9.26,
+   "rs": 27,
+   "sector_rs": 70,
+   "flag": null,
+   "rs_prev": 29
+  },
   "HYUNDAI": {
    "sector": "Automobiles & Auto Components",
-   "ret3m": -15.07,
-   "rs": 14,
-   "sector_rs": 14,
+   "ret3m": -13.67,
+   "rs": 18,
+   "sector_rs": 15,
    "flag": null,
-   "rs_prev": 20
+   "rs_prev": 14
   },
   "ICICIBANK": {
    "sector": "Banking and Finance",
-   "ret3m": 22.21,
-   "rs": 89,
-   "sector_rs": 83,
+   "ret3m": 22.85,
+   "rs": 93,
+   "sector_rs": 89,
    "flag": null,
    "rs_prev": 89
   },
   "ICICIGI": {
    "sector": "Banking and Finance",
-   "ret3m": 13.16,
-   "rs": 77,
-   "sector_rs": 73,
+   "ret3m": 7.0,
+   "rs": 66,
+   "sector_rs": 59,
    "flag": null,
-   "rs_prev": 79
+   "rs_prev": 77
   },
   "ICICILIFE": {
    "sector": "Banking and Finance",
@@ -893,71 +893,71 @@
   },
   "IDEA": {
    "sector": "Telecom Services",
-   "ret3m": -20.62,
-   "rs": 6,
+   "ret3m": -24.05,
+   "rs": 4,
    "sector_rs": 1,
    "flag": null,
-   "rs_prev": 5
+   "rs_prev": 6
   },
   "IDFCFIRSTB": {
    "sector": "Banking and Finance",
-   "ret3m": -5.18,
-   "rs": 36,
-   "sector_rs": 33,
+   "ret3m": -4.38,
+   "rs": 39,
+   "sector_rs": 31,
    "flag": null,
-   "rs_prev": 39
+   "rs_prev": 36
   },
   "INDHOTEL": {
    "sector": "Hotels Restaurants & Tourism",
-   "ret3m": 23.47,
+   "ret3m": 21.08,
    "rs": 91,
    "sector_rs": 99,
    "flag": null,
-   "rs_prev": 97
+   "rs_prev": 91
   },
   "INDIANB": {
    "sector": "Banking and Finance",
-   "ret3m": 10.43,
-   "rs": 71,
-   "sector_rs": 63,
+   "ret3m": 4.88,
+   "rs": 63,
+   "sector_rs": 55,
    "flag": null,
-   "rs_prev": 69
+   "rs_prev": 71
   },
   "INDIGO": {
    "sector": "Transportation",
-   "ret3m": 13.46,
-   "rs": 78,
-   "sector_rs": 99,
+   "ret3m": 7.29,
+   "rs": 67,
+   "sector_rs": 74,
    "flag": null,
-   "rs_prev": 82
+   "rs_prev": 78
   },
   "INDUSINDBK": {
    "sector": "Banking and Finance",
-   "ret3m": 5.09,
-   "rs": 60,
-   "sector_rs": 57,
+   "ret3m": 11.29,
+   "rs": 79,
+   "sector_rs": 73,
    "flag": null,
-   "rs_prev": 45
+   "rs_prev": 60
   },
   "INDUSTOWER": {
    "sector": "Telecom Services",
-   "ret3m": -1.92,
+   "ret3m": -3.34,
    "rs": 42,
    "sector_rs": 50,
    "flag": null,
-   "rs_prev": 38
+   "rs_prev": 42
   },
   "INFY": {
    "sector": "Software & Services",
-   "ret3m": 4.52,
-   "rs": 58,
-   "sector_rs": 39,
+   "ret3m": 8.33,
+   "rs": 70,
+   "sector_rs": 54,
    "flag": null,
-   "rs_prev": 81
+   "rs_prev": 58
   },
   "INOXWIND": {
    "sector": "General Industrials",
-   "ret3m": -36.2,
+   "ret3m": -29.32,
    "rs": 1,
    "sector_rs": 1,
    "flag": null,
@@ -965,87 +965,87 @@
   },
   "IOC": {
    "sector": "Oil & Gas",
-   "ret3m": 5.84,
-   "rs": 61,
+   "ret3m": 8.1,
+   "rs": 69,
    "sector_rs": 66,
    "flag": null,
-   "rs_prev": 68
+   "rs_prev": 61
   },
   "IRFC": {
    "sector": "Banking and Finance",
-   "ret3m": -5.89,
-   "rs": 32,
-   "sector_rs": 31,
+   "ret3m": -3.64,
+   "rs": 41,
+   "sector_rs": 33,
    "flag": null,
-   "rs_prev": 42
+   "rs_prev": 32
   },
   "ITC": {
    "sector": "Food, Beverages & Tobacco",
-   "ret3m": 16.28,
-   "rs": 84,
+   "ret3m": 10.22,
+   "rs": 77,
    "sector_rs": 79,
    "flag": null,
    "rs_prev": 84
   },
   "JINDALSTEL": {
    "sector": "Metals & Mining",
-   "ret3m": -1.8,
-   "rs": 42,
-   "sector_rs": 89,
+   "ret3m": -6.71,
+   "rs": 32,
+   "sector_rs": 79,
    "flag": null,
-   "rs_prev": 44
+   "rs_prev": 42
   },
   "JIOFIN": {
    "sector": "Banking and Finance",
-   "ret3m": -8.6,
-   "rs": 27,
-   "sector_rs": 25,
+   "ret3m": -10.53,
+   "rs": 26,
+   "sector_rs": 21,
    "flag": null,
-   "rs_prev": 29
+   "rs_prev": 27
   },
   "JSWENERGY": {
    "sector": "Utilities",
-   "ret3m": -5.93,
-   "rs": 32,
-   "sector_rs": 45,
+   "ret3m": -6.21,
+   "rs": 33,
+   "sector_rs": 23,
    "flag": null,
-   "rs_prev": 31
+   "rs_prev": 32
   },
   "JSWSTEEL": {
    "sector": "Metals & Mining",
-   "ret3m": 3.9,
-   "rs": 56,
+   "ret3m": 2.54,
+   "rs": 58,
    "sector_rs": 99,
    "flag": null,
-   "rs_prev": 55
+   "rs_prev": 56
   },
   "JUBLFOOD": {
    "sector": "Hotels Restaurants & Tourism",
-   "ret3m": -14.12,
-   "rs": 16,
+   "ret3m": -14.88,
+   "rs": 15,
    "sector_rs": 1,
    "flag": null,
    "rs_prev": 16
   },
   "KALYANKJIL": {
    "sector": "Textiles Apparels & Accessories",
-   "ret3m": 24.74,
-   "rs": 92,
+   "ret3m": 25.18,
+   "rs": 94,
    "sector_rs": 99,
    "flag": null,
-   "rs_prev": 78
+   "rs_prev": 92
   },
   "KARURVYSYA": {
    "sector": "Banking and Finance",
-   "ret3m": -0.23,
-   "rs": 47,
-   "sector_rs": 39,
+   "ret3m": -5.96,
+   "rs": 34,
+   "sector_rs": 29,
    "flag": null,
-   "rs_prev": 40
+   "rs_prev": 47
   },
   "KAYNES": {
    "sector": "Consumer Durables",
-   "ret3m": -25.32,
+   "ret3m": -25.78,
    "rs": 3,
    "sector_rs": 1,
    "flag": null,
@@ -1053,399 +1053,399 @@
   },
   "KEI": {
    "sector": "Consumer Durables",
-   "ret3m": -21.69,
-   "rs": 5,
+   "ret3m": -24.63,
+   "rs": 3,
    "sector_rs": 8,
    "flag": null,
-   "rs_prev": 10
+   "rs_prev": 5
   },
   "KFINTECH": {
    "sector": "Banking and Finance",
-   "ret3m": 9.14,
-   "rs": 69,
-   "sector_rs": 61,
+   "ret3m": 8.5,
+   "rs": 71,
+   "sector_rs": 63,
    "flag": null,
-   "rs_prev": 70
+   "rs_prev": 69
   },
   "KOTAKBANK": {
    "sector": "Banking and Finance",
-   "ret3m": 26.27,
-   "rs": 93,
-   "sector_rs": 87,
-   "flag": null,
-   "rs_prev": 91
-  },
-  "KPITTECH": {
-   "sector": "Software & Services",
-   "ret3m": 6.69,
-   "rs": 63,
-   "sector_rs": 54,
-   "flag": null,
-   "rs_prev": 50
-  },
-  "LAURUSLABS": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 39.19,
-   "rs": 98,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 99
-  },
-  "LICHSGFIN": {
-   "sector": "Banking and Finance",
-   "ret3m": 3.97,
-   "rs": 56,
-   "sector_rs": 49,
-   "flag": null,
-   "rs_prev": 52
-  },
-  "LICI": {
-   "sector": "Banking and Finance",
-   "ret3m": 1.69,
-   "rs": 50,
-   "sector_rs": 43,
-   "flag": null,
-   "rs_prev": 49
-  },
-  "LODHA": {
-   "sector": "Realty",
-   "ret3m": 7.45,
-   "rs": 65,
-   "sector_rs": 21,
-   "flag": null,
-   "rs_prev": 67
-  },
-  "LT": {
-   "sector": "Cement and Construction",
-   "ret3m": 11.32,
-   "rs": 72,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 62
-  },
-  "LTF": {
-   "sector": "Banking and Finance",
-   "ret3m": -14.55,
-   "rs": 15,
-   "sector_rs": 7,
-   "flag": null,
-   "rs_prev": 14
-  },
-  "LTM": {
-   "sector": "Software & Services",
-   "ret3m": -2.66,
-   "rs": 39,
-   "sector_rs": 24,
-   "flag": null,
-   "rs_prev": 57
-  },
-  "LUPIN": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 9.7,
-   "rs": 70,
-   "sector_rs": 16,
-   "flag": null,
-   "rs_prev": 45
-  },
-  "M&M": {
-   "sector": "Automobiles & Auto Components",
-   "ret3m": 13.43,
-   "rs": 78,
-   "sector_rs": 73,
-   "flag": null,
-   "rs_prev": 75
-  },
-  "MAHABANK": {
-   "sector": "Banking and Finance",
-   "ret3m": 12.52,
-   "rs": 75,
-   "sector_rs": 71,
-   "flag": null,
-   "rs_prev": 95
-  },
-  "MANAPPURAM": {
-   "sector": "Banking and Finance",
-   "ret3m": -20.1,
-   "rs": 7,
-   "sector_rs": 3,
-   "flag": null,
-   "rs_prev": 6
-  },
-  "MANKIND": {
-   "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 23.11,
-   "rs": 90,
-   "sector_rs": 69,
-   "flag": null,
-   "rs_prev": 88
-  },
-  "MARICO": {
-   "sector": "FMCG",
-   "ret3m": 20.91,
-   "rs": 88,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 85
-  },
-  "MARUTI": {
-   "sector": "Automobiles & Auto Components",
-   "ret3m": 12.17,
-   "rs": 75,
-   "sector_rs": 66,
-   "flag": null,
-   "rs_prev": 73
-  },
-  "MAXHEALTH": {
-   "sector": "Healthcare",
-   "ret3m": 8.92,
-   "rs": 68,
-   "sector_rs": 99,
-   "flag": null,
-   "rs_prev": 58
-  },
-  "MAZDOCK": {
-   "sector": "General Industrials",
-   "ret3m": -18.86,
-   "rs": 9,
-   "sector_rs": 13,
-   "flag": null,
-   "rs_prev": 9
-  },
-  "MCX": {
-   "sector": "Banking and Finance",
-   "ret3m": 27.01,
-   "rs": 94,
-   "sector_rs": 91,
-   "flag": null,
-   "rs_prev": 93
-  },
-  "MFSL": {
-   "sector": "Banking and Finance",
-   "ret3m": -9.22,
-   "rs": 27,
-   "sector_rs": 23,
-   "flag": null,
-   "rs_prev": 30
-  },
-  "MOTHERSON": {
-   "sector": "Automobiles & Auto Components",
-   "ret3m": 2.21,
-   "rs": 52,
-   "sector_rs": 40,
-   "flag": null,
-   "rs_prev": 54
-  },
-  "MOTILALOFS": {
-   "sector": "Banking and Finance",
-   "ret3m": 30.37,
+   "ret3m": 26.24,
    "rs": 95,
    "sector_rs": 95,
    "flag": null,
-   "rs_prev": 94
+   "rs_prev": 93
   },
-  "MPHASIS": {
+  "KPITTECH": {
    "sector": "Software & Services",
-   "ret3m": 4.09,
-   "rs": 57,
-   "sector_rs": 31,
+   "ret3m": 5.51,
+   "rs": 64,
+   "sector_rs": 46,
    "flag": null,
-   "rs_prev": 59
+   "rs_prev": 63
   },
-  "MUTHOOTFIN": {
-   "sector": "Banking and Finance",
-   "ret3m": -13.24,
-   "rs": 20,
-   "sector_rs": 13,
-   "flag": null,
-   "rs_prev": 19
-  },
-  "NAM-INDIA": {
-   "sector": "Banking and Finance",
-   "ret3m": -13.66,
-   "rs": 18,
-   "sector_rs": 11,
-   "flag": null,
-   "rs_prev": 12
-  },
-  "NATIONALUM": {
-   "sector": "Metals & Mining",
-   "ret3m": -13.25,
-   "rs": 19,
-   "sector_rs": 30,
-   "flag": null,
-   "rs_prev": 9
-  },
-  "NAUKRI": {
-   "sector": "Retailing",
-   "ret3m": -0.86,
-   "rs": 45,
-   "sector_rs": 50,
-   "flag": null,
-   "rs_prev": 52
-  },
-  "NAVINFLUOR": {
-   "sector": "Chemicals & Petrochemicals",
-   "ret3m": 40.75,
+  "LAURUSLABS": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 45.29,
    "rs": 99,
    "sector_rs": 99,
    "flag": null,
    "rs_prev": 98
   },
-  "NBCC": {
-   "sector": "Cement and Construction",
-   "ret3m": -12.27,
-   "rs": 21,
-   "sector_rs": 15,
+  "LICHSGFIN": {
+   "sector": "Banking and Finance",
+   "ret3m": 1.06,
+   "rs": 54,
+   "sector_rs": 47,
    "flag": null,
-   "rs_prev": 18
+   "rs_prev": 56
   },
-  "NESTLEIND": {
-   "sector": "FMCG",
-   "ret3m": -3.96,
-   "rs": 37,
-   "sector_rs": 29,
-   "flag": null,
-   "rs_prev": 30
-  },
-  "NHPC": {
-   "sector": "Utilities",
-   "ret3m": -0.97,
-   "rs": 44,
-   "sector_rs": 66,
+  "LICI": {
+   "sector": "Banking and Finance",
+   "ret3m": -1.85,
+   "rs": 45,
+   "sector_rs": 37,
    "flag": null,
    "rs_prev": 50
   },
-  "NMDC": {
-   "sector": "Metals & Mining",
-   "ret3m": -15.41,
-   "rs": 13,
-   "sector_rs": 11,
+  "LODHA": {
+   "sector": "Realty",
+   "ret3m": 1.89,
+   "rs": 56,
+   "sector_rs": 21,
+   "flag": null,
+   "rs_prev": 65
+  },
+  "LT": {
+   "sector": "Cement and Construction",
+   "ret3m": 8.87,
+   "rs": 72,
+   "sector_rs": 99,
+   "flag": null,
+   "rs_prev": 72
+  },
+  "LTF": {
+   "sector": "Banking and Finance",
+   "ret3m": -7.73,
+   "rs": 30,
+   "sector_rs": 25,
+   "flag": null,
+   "rs_prev": 15
+  },
+  "LTM": {
+   "sector": "Software & Services",
+   "ret3m": 0.61,
+   "rs": 53,
+   "sector_rs": 16,
+   "flag": null,
+   "rs_prev": 39
+  },
+  "LUPIN": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 1.47,
+   "rs": 55,
+   "sector_rs": 9,
+   "flag": null,
+   "rs_prev": 70
+  },
+  "M&M": {
+   "sector": "Automobiles & Auto Components",
+   "ret3m": 13.41,
+   "rs": 82,
+   "sector_rs": 78,
+   "flag": null,
+   "rs_prev": 78
+  },
+  "MAHABANK": {
+   "sector": "Banking and Finance",
+   "ret3m": 4.25,
+   "rs": 61,
+   "sector_rs": 51,
+   "flag": null,
+   "rs_prev": 75
+  },
+  "MANAPPURAM": {
+   "sector": "Banking and Finance",
+   "ret3m": -22.16,
+   "rs": 6,
+   "sector_rs": 1,
    "flag": null,
    "rs_prev": 7
   },
-  "NTPC": {
-   "sector": "Utilities",
-   "ret3m": -0.34,
-   "rs": 46,
-   "sector_rs": 77,
+  "MANKIND": {
+   "sector": "Pharmaceuticals & Biotechnology",
+   "ret3m": 13.54,
+   "rs": 83,
+   "sector_rs": 61,
    "flag": null,
-   "rs_prev": 34
+   "rs_prev": 90
   },
-  "NYKAA": {
-   "sector": "Retailing",
-   "ret3m": 15.91,
-   "rs": 82,
-   "sector_rs": 83,
+  "MARICO": {
+   "sector": "FMCG",
+   "ret3m": 16.0,
+   "rs": 85,
+   "sector_rs": 99,
    "flag": null,
-   "rs_prev": 69
+   "rs_prev": 88
   },
-  "OBEROIRLTY": {
-   "sector": "Realty",
-   "ret3m": 3.1,
-   "rs": 53,
-   "sector_rs": 1,
+  "MARUTI": {
+   "sector": "Automobiles & Auto Components",
+   "ret3m": 9.66,
+   "rs": 75,
+   "sector_rs": 64,
+   "flag": null,
+   "rs_prev": 75
+  },
+  "MAXHEALTH": {
+   "sector": "Healthcare",
+   "ret3m": 8.01,
+   "rs": 69,
+   "sector_rs": 66,
    "flag": null,
    "rs_prev": 68
   },
-  "OFSS": {
+  "MAZDOCK": {
+   "sector": "General Industrials",
+   "ret3m": -14.83,
+   "rs": 16,
+   "sector_rs": 24,
+   "flag": null,
+   "rs_prev": 9
+  },
+  "MCX": {
+   "sector": "Banking and Finance",
+   "ret3m": 18.5,
+   "rs": 89,
+   "sector_rs": 85,
+   "flag": null,
+   "rs_prev": 94
+  },
+  "MFSL": {
+   "sector": "Banking and Finance",
+   "ret3m": -2.61,
+   "rs": 43,
+   "sector_rs": 35,
+   "flag": null,
+   "rs_prev": 27
+  },
+  "MOTHERSON": {
+   "sector": "Automobiles & Auto Components",
+   "ret3m": -1.03,
+   "rs": 48,
+   "sector_rs": 43,
+   "flag": null,
+   "rs_prev": 52
+  },
+  "MOTILALOFS": {
+   "sector": "Banking and Finance",
+   "ret3m": 25.31,
+   "rs": 94,
+   "sector_rs": 93,
+   "flag": null,
+   "rs_prev": 95
+  },
+  "MPHASIS": {
    "sector": "Software & Services",
-   "ret3m": -21.17,
-   "rs": 5,
+   "ret3m": 1.48,
+   "rs": 55,
+   "sector_rs": 24,
+   "flag": null,
+   "rs_prev": 57
+  },
+  "MUTHOOTFIN": {
+   "sector": "Banking and Finance",
+   "ret3m": -12.8,
+   "rs": 20,
    "sector_rs": 9,
    "flag": null,
-   "rs_prev": 6
+   "rs_prev": 20
+  },
+  "NAM-INDIA": {
+   "sector": "Banking and Finance",
+   "ret3m": -15.99,
+   "rs": 13,
+   "sector_rs": 7,
+   "flag": null,
+   "rs_prev": 18
+  },
+  "NATIONALUM": {
+   "sector": "Metals & Mining",
+   "ret3m": -18.68,
+   "rs": 9,
+   "sector_rs": 11,
+   "flag": null,
+   "rs_prev": 19
+  },
+  "NAUKRI": {
+   "sector": "Retailing",
+   "ret3m": -5.31,
+   "rs": 37,
+   "sector_rs": 50,
+   "flag": null,
+   "rs_prev": 45
+  },
+  "NAVINFLUOR": {
+   "sector": "Chemicals & Petrochemicals",
+   "ret3m": 39.85,
+   "rs": 98,
+   "sector_rs": 99,
+   "flag": null,
+   "rs_prev": 99
+  },
+  "NBCC": {
+   "sector": "Cement and Construction",
+   "ret3m": -12.79,
+   "rs": 20,
+   "sector_rs": 15,
+   "flag": null,
+   "rs_prev": 21
+  },
+  "NESTLEIND": {
+   "sector": "FMCG",
+   "ret3m": -5.95,
+   "rs": 34,
+   "sector_rs": 29,
+   "flag": null,
+   "rs_prev": 37
+  },
+  "NHPC": {
+   "sector": "Utilities",
+   "ret3m": 0.63,
+   "rs": 53,
+   "sector_rs": 88,
+   "flag": null,
+   "rs_prev": 44
+  },
+  "NMDC": {
+   "sector": "Metals & Mining",
+   "ret3m": -18.52,
+   "rs": 11,
+   "sector_rs": 21,
+   "flag": null,
+   "rs_prev": 13
+  },
+  "NTPC": {
+   "sector": "Utilities",
+   "ret3m": -3.18,
+   "rs": 42,
+   "sector_rs": 55,
+   "flag": null,
+   "rs_prev": 46
+  },
+  "NYKAA": {
+   "sector": "Retailing",
+   "ret3m": 12.6,
+   "rs": 81,
+   "sector_rs": 66,
+   "flag": null,
+   "rs_prev": 82
+  },
+  "OBEROIRLTY": {
+   "sector": "Realty",
+   "ret3m": -5.3,
+   "rs": 38,
+   "sector_rs": 1,
+   "flag": null,
+   "rs_prev": 53
+  },
+  "OFSS": {
+   "sector": "Software & Services",
+   "ret3m": -13.18,
+   "rs": 19,
+   "sector_rs": 1,
+   "flag": null,
+   "rs_prev": 5
   },
   "OIL": {
    "sector": "Oil & Gas",
-   "ret3m": -9.29,
-   "rs": 26,
+   "ret3m": -12.39,
+   "rs": 22,
+   "sector_rs": 1,
+   "flag": null,
+   "rs_prev": 26
+  },
+  "ONGC": {
+   "sector": "Oil & Gas",
+   "ret3m": -8.19,
+   "rs": 29,
+   "sector_rs": 17,
+   "flag": null,
+   "rs_prev": 31
+  },
+  "PAGEIND": {
+   "sector": "Textiles Apparels & Accessories",
+   "ret3m": -21.74,
+   "rs": 6,
+   "sector_rs": 1,
+   "flag": null,
+   "rs_prev": 11
+  },
+  "PATANJALI": {
+   "sector": "FMCG",
+   "ret3m": -26.39,
+   "rs": 2,
    "sector_rs": 1,
    "flag": null,
    "rs_prev": 14
   },
-  "ONGC": {
-   "sector": "Oil & Gas",
-   "ret3m": -6.79,
-   "rs": 31,
-   "sector_rs": 17,
-   "flag": null,
-   "rs_prev": 32
-  },
-  "PAGEIND": {
-   "sector": "Textiles Apparels & Accessories",
-   "ret3m": -16.88,
-   "rs": 11,
-   "sector_rs": 1,
-   "flag": null,
-   "rs_prev": 18
-  },
-  "PATANJALI": {
-   "sector": "FMCG",
-   "ret3m": -15.15,
-   "rs": 14,
-   "sector_rs": 1,
-   "flag": null,
-   "rs_prev": 41
-  },
   "PAYTM": {
    "sector": "Software & Services",
-   "ret3m": -9.18,
-   "rs": 27,
-   "sector_rs": 16,
+   "ret3m": -3.76,
+   "rs": 40,
+   "sector_rs": 9,
    "flag": null,
-   "rs_prev": 33
+   "rs_prev": 27
   },
   "PERSISTENT": {
    "sector": "Software & Services",
-   "ret3m": 18.7,
-   "rs": 87,
-   "sector_rs": 84,
-   "flag": null,
-   "rs_prev": 79
-  },
-  "PETRONET": {
-   "sector": "Oil & Gas",
-   "ret3m": 16.22,
-   "rs": 83,
-   "sector_rs": 99,
+   "ret3m": 12.34,
+   "rs": 80,
+   "sector_rs": 76,
    "flag": null,
    "rs_prev": 87
   },
+  "PETRONET": {
+   "sector": "Oil & Gas",
+   "ret3m": 18.64,
+   "rs": 90,
+   "sector_rs": 99,
+   "flag": null,
+   "rs_prev": 83
+  },
   "PFC": {
    "sector": "Banking and Finance",
-   "ret3m": -7.96,
-   "rs": 30,
-   "sector_rs": 29,
+   "ret3m": -9.82,
+   "rs": 27,
+   "sector_rs": 23,
    "flag": null,
-   "rs_prev": 21
+   "rs_prev": 30
   },
   "PGEL": {
    "sector": "Consumer Durables",
-   "ret3m": 6.96,
-   "rs": 64,
-   "sector_rs": 85,
+   "ret3m": 4.01,
+   "rs": 60,
+   "sector_rs": 99,
    "flag": null,
-   "rs_prev": 51
+   "rs_prev": 64
   },
   "PHOENIXLTD": {
    "sector": "Realty",
-   "ret3m": 17.23,
-   "rs": 85,
-   "sector_rs": 79,
+   "ret3m": 16.1,
+   "rs": 86,
+   "sector_rs": 99,
    "flag": null,
-   "rs_prev": 89
+   "rs_prev": 85
   },
   "PIDILITIND": {
    "sector": "Chemicals & Petrochemicals",
-   "ret3m": 1.92,
-   "rs": 51,
-   "sector_rs": 50,
+   "ret3m": 4.21,
+   "rs": 61,
+   "sector_rs": 74,
    "flag": null,
-   "rs_prev": 58
+   "rs_prev": 51
   },
   "PIIND": {
    "sector": "Chemicals & Petrochemicals",
-   "ret3m": -43.9,
+   "ret3m": -46.75,
    "rs": 1,
    "sector_rs": 1,
    "flag": null,
@@ -1453,279 +1453,279 @@
   },
   "PNB": {
    "sector": "Banking and Finance",
-   "ret3m": 26.8,
-   "rs": 94,
-   "sector_rs": 89,
+   "ret3m": 22.2,
+   "rs": 93,
+   "sector_rs": 87,
    "flag": null,
-   "rs_prev": 97
+   "rs_prev": 94
   },
   "PNBHOUSING": {
    "sector": "Banking and Finance",
-   "ret3m": -2.48,
-   "rs": 39,
-   "sector_rs": 35,
+   "ret3m": -0.72,
+   "rs": 49,
+   "sector_rs": 41,
    "flag": null,
-   "rs_prev": 35
+   "rs_prev": 39
   },
   "POLICYBZR": {
    "sector": "Software & Services",
-   "ret3m": -29.09,
-   "rs": 2,
-   "sector_rs": 1,
+   "ret3m": 5.2,
+   "rs": 64,
+   "sector_rs": 39,
    "flag": null,
    "rs_prev": 2
   },
   "POLYCAB": {
    "sector": "Consumer Durables",
-   "ret3m": -12.65,
-   "rs": 20,
+   "ret3m": -15.74,
+   "rs": 14,
    "sector_rs": 36,
    "flag": null,
-   "rs_prev": 22
+   "rs_prev": 20
   },
   "POWERGRID": {
    "sector": "Utilities",
-   "ret3m": -1.44,
-   "rs": 43,
-   "sector_rs": 55,
+   "ret3m": -0.63,
+   "rs": 50,
+   "sector_rs": 66,
    "flag": null,
    "rs_prev": 43
   },
   "POWERINDIA": {
    "sector": "General Industrials",
-   "ret3m": -2.14,
-   "rs": 41,
-   "sector_rs": 64,
+   "ret3m": -1.08,
+   "rs": 48,
+   "sector_rs": 70,
    "flag": null,
-   "rs_prev": 38
+   "rs_prev": 41
   },
   "PREMIERENE": {
    "sector": "Consumer Durables",
-   "ret3m": -19.07,
-   "rs": 8,
-   "sector_rs": 15,
+   "ret3m": -21.54,
+   "rs": 7,
+   "sector_rs": 22,
    "flag": null,
-   "rs_prev": 11
+   "rs_prev": 8
   },
   "PRESTIGE": {
    "sector": "Realty",
-   "ret3m": 15.65,
-   "rs": 81,
+   "ret3m": 12.04,
+   "rs": 80,
    "sector_rs": 60,
    "flag": null,
-   "rs_prev": 83
+   "rs_prev": 81
   },
   "RADICO": {
    "sector": "Food, Beverages & Tobacco",
-   "ret3m": -5.85,
-   "rs": 33,
+   "ret3m": -7.07,
+   "rs": 31,
    "sector_rs": 21,
    "flag": null,
-   "rs_prev": 65
+   "rs_prev": 33
   },
   "RBLBANK": {
    "sector": "Banking and Finance",
-   "ret3m": 0.57,
-   "rs": 48,
-   "sector_rs": 41,
+   "ret3m": 0.11,
+   "rs": 51,
+   "sector_rs": 45,
    "flag": null,
-   "rs_prev": 49
+   "rs_prev": 48
   },
   "RECLTD": {
    "sector": "Banking and Finance",
-   "ret3m": -8.17,
-   "rs": 29,
-   "sector_rs": 27,
+   "ret3m": -10.58,
+   "rs": 25,
+   "sector_rs": 19,
    "flag": null,
-   "rs_prev": 27
+   "rs_prev": 29
   },
   "RELIANCE": {
    "sector": "Oil & Gas",
-   "ret3m": 1.6,
-   "rs": 50,
+   "ret3m": 0.23,
+   "rs": 52,
    "sector_rs": 50,
    "flag": null,
-   "rs_prev": 53
+   "rs_prev": 50
   },
   "RVNL": {
    "sector": "Cement and Construction",
-   "ret3m": -13.39,
-   "rs": 19,
-   "sector_rs": 1,
+   "ret3m": -11.35,
+   "rs": 24,
+   "sector_rs": 29,
    "flag": null,
-   "rs_prev": 27
+   "rs_prev": 19
   },
   "SAGILITY": {
    "sector": "Healthcare",
-   "ret3m": -5.72,
-   "rs": 33,
+   "ret3m": -8.97,
+   "rs": 28,
    "sector_rs": 1,
    "flag": null,
-   "rs_prev": 43
+   "rs_prev": 33
   },
   "SAIL": {
    "sector": "Metals & Mining",
-   "ret3m": -11.37,
-   "rs": 23,
-   "sector_rs": 50,
+   "ret3m": -17.16,
+   "rs": 12,
+   "sector_rs": 30,
    "flag": null,
-   "rs_prev": 15
+   "rs_prev": 23
   },
   "SBICARD": {
    "sector": "Banking and Finance",
-   "ret3m": -14.33,
-   "rs": 16,
-   "sector_rs": 9,
-   "flag": null,
-   "rs_prev": 12
-  },
-  "SBILIFE": {
-   "sector": "Banking and Finance",
-   "ret3m": 4.55,
-   "rs": 58,
-   "sector_rs": 51,
-   "flag": null,
-   "rs_prev": 63
-  },
-  "SBIN": {
-   "sector": "Banking and Finance",
-   "ret3m": 11.62,
-   "rs": 73,
-   "sector_rs": 67,
-   "flag": null,
-   "rs_prev": 78
-  },
-  "SHREECEM": {
-   "sector": "Cement and Construction",
-   "ret3m": 3.58,
-   "rs": 55,
-   "sector_rs": 71,
-   "flag": null,
-   "rs_prev": 66
-  },
-  "SHRIRAMFIN": {
-   "sector": "Banking and Finance",
-   "ret3m": -11.98,
-   "rs": 22,
-   "sector_rs": 15,
+   "ret3m": -11.99,
+   "rs": 23,
+   "sector_rs": 17,
    "flag": null,
    "rs_prev": 16
   },
-  "SIEMENS": {
-   "sector": "General Industrials",
-   "ret3m": -4.0,
-   "rs": 37,
-   "sector_rs": 47,
+  "SBILIFE": {
+   "sector": "Banking and Finance",
+   "ret3m": -0.14,
+   "rs": 50,
+   "sector_rs": 43,
    "flag": null,
-   "rs_prev": 27
+   "rs_prev": 58
   },
-  "SOLARINDS": {
-   "sector": "General Industrials",
-   "ret3m": 7.73,
-   "rs": 66,
-   "sector_rs": 87,
+  "SBIN": {
+   "sector": "Banking and Finance",
+   "ret3m": 11.09,
+   "rs": 78,
+   "sector_rs": 71,
+   "flag": null,
+   "rs_prev": 73
+  },
+  "SHREECEM": {
+   "sector": "Cement and Construction",
+   "ret3m": -2.33,
+   "rs": 44,
+   "sector_rs": 57,
+   "flag": null,
+   "rs_prev": 55
+  },
+  "SHRIRAMFIN": {
+   "sector": "Banking and Finance",
+   "ret3m": -12.25,
+   "rs": 22,
+   "sector_rs": 15,
    "flag": null,
    "rs_prev": 22
   },
+  "SIEMENS": {
+   "sector": "General Industrials",
+   "ret3m": -3.92,
+   "rs": 39,
+   "sector_rs": 53,
+   "flag": null,
+   "rs_prev": 37
+  },
+  "SOLARINDS": {
+   "sector": "General Industrials",
+   "ret3m": -1.54,
+   "rs": 46,
+   "sector_rs": 64,
+   "flag": null,
+   "rs_prev": 66
+  },
   "SONACOMS": {
    "sector": "Automobiles & Auto Components",
-   "ret3m": 21.81,
-   "rs": 89,
-   "sector_rs": 79,
+   "ret3m": 18.13,
+   "rs": 88,
+   "sector_rs": 85,
    "flag": null,
-   "rs_prev": 92
+   "rs_prev": 89
   },
   "SRF": {
    "sector": "Chemicals & Petrochemicals",
-   "ret3m": 6.15,
-   "rs": 62,
-   "sector_rs": 74,
+   "ret3m": -4.3,
+   "rs": 39,
+   "sector_rs": 50,
    "flag": null,
-   "rs_prev": 67
+   "rs_prev": 62
   },
   "SUNPHARMA": {
    "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 18.15,
-   "rs": 86,
-   "sector_rs": 61,
+   "ret3m": 15.03,
+   "rs": 84,
+   "sector_rs": 69,
    "flag": null,
-   "rs_prev": 59
+   "rs_prev": 86
   },
   "SUPREMEIND": {
    "sector": "General Industrials",
-   "ret3m": -15.99,
-   "rs": 12,
-   "sector_rs": 24,
+   "ret3m": -18.54,
+   "rs": 10,
+   "sector_rs": 18,
    "flag": null,
-   "rs_prev": 25
+   "rs_prev": 12
   },
   "SUZLON": {
    "sector": "General Industrials",
-   "ret3m": -22.44,
-   "rs": 3,
+   "ret3m": -24.02,
+   "rs": 4,
    "sector_rs": 7,
    "flag": null,
-   "rs_prev": 4
+   "rs_prev": 3
   },
   "SWIGGY": {
    "sector": "Retailing",
-   "ret3m": -21.99,
-   "rs": 4,
+   "ret3m": -22.25,
+   "rs": 6,
    "sector_rs": 1,
    "flag": null,
    "rs_prev": 4
   },
   "SYRMA": {
    "sector": "Consumer Durables",
-   "ret3m": -1.18,
-   "rs": 44,
+   "ret3m": -2.86,
+   "rs": 43,
    "sector_rs": 64,
    "flag": null,
-   "rs_prev": 55
+   "rs_prev": 44
   },
   "TATACONSUM": {
    "sector": "Food, Beverages & Tobacco",
-   "ret3m": 17.09,
+   "ret3m": 15.95,
    "rs": 85,
    "sector_rs": 99,
    "flag": null,
-   "rs_prev": 80
+   "rs_prev": 85
   },
   "TATAELXSI": {
    "sector": "Software & Services",
-   "ret3m": 15.1,
-   "rs": 80,
-   "sector_rs": 69,
+   "ret3m": 17.32,
+   "rs": 87,
+   "sector_rs": 84,
    "flag": null,
-   "rs_prev": 81
+   "rs_prev": 80
   },
   "TATAPOWER": {
    "sector": "Utilities",
-   "ret3m": -13.83,
-   "rs": 17,
+   "ret3m": -13.77,
+   "rs": 18,
    "sector_rs": 12,
    "flag": null,
-   "rs_prev": 22
+   "rs_prev": 17
   },
   "TATASTEEL": {
    "sector": "Metals & Mining",
-   "ret3m": -12.13,
-   "rs": 22,
-   "sector_rs": 40,
+   "ret3m": -15.73,
+   "rs": 15,
+   "sector_rs": 50,
    "flag": null,
-   "rs_prev": 16
+   "rs_prev": 22
   },
   "TCS": {
    "sector": "Software & Services",
-   "ret3m": 20.67,
-   "rs": 88,
+   "ret3m": 18.87,
+   "rs": 90,
    "sector_rs": 91,
    "flag": null,
-   "rs_prev": 87
+   "rs_prev": 88
   },
   "TECHM": {
    "sector": "Software & Services",
-   "ret3m": -37.49,
+   "ret3m": -42.46,
    "rs": null,
    "sector_rs": null,
    "flag": "2026-11-30: Bonus 1:1",
@@ -1733,119 +1733,119 @@
   },
   "TIINDIA": {
    "sector": "Automobiles & Auto Components",
-   "ret3m": -18.96,
-   "rs": 9,
+   "ret3m": -20.92,
+   "rs": 8,
    "sector_rs": 1,
    "flag": null,
-   "rs_prev": 10
+   "rs_prev": 9
   },
   "TITAN": {
    "sector": "Textiles Apparels & Accessories",
-   "ret3m": -2.83,
-   "rs": 38,
+   "ret3m": -2.21,
+   "rs": 45,
    "sector_rs": 50,
    "flag": null,
-   "rs_prev": 36
+   "rs_prev": 38
   },
   "TMPV": {
    "sector": "Automobiles & Auto Components",
-   "ret3m": -15.37,
-   "rs": 13,
+   "ret3m": -14.01,
+   "rs": 17,
    "sector_rs": 8,
    "flag": null,
-   "rs_prev": 17
+   "rs_prev": 13
   },
   "TORNTPHARM": {
    "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 8.76,
-   "rs": 67,
-   "sector_rs": 9,
+   "ret3m": 2.54,
+   "rs": 57,
+   "sector_rs": 16,
    "flag": null,
-   "rs_prev": 47
+   "rs_prev": 67
   },
   "TRENT": {
    "sector": "Retailing",
-   "ret3m": 13.17,
-   "rs": 78,
-   "sector_rs": 66,
+   "ret3m": 20.29,
+   "rs": 91,
+   "sector_rs": 83,
    "flag": null,
    "rs_prev": 78
   },
   "TVSMOTOR": {
    "sector": "Automobiles & Auto Components",
-   "ret3m": 4.29,
+   "ret3m": 1.99,
    "rs": 57,
-   "sector_rs": 47,
+   "sector_rs": 50,
    "flag": null,
-   "rs_prev": 68
+   "rs_prev": 57
   },
   "UJJIVANSFB": {
    "sector": "Banking and Finance",
-   "ret3m": -20.16,
-   "rs": 7,
-   "sector_rs": 1,
+   "ret3m": -17.71,
+   "rs": 11,
+   "sector_rs": 5,
    "flag": null,
-   "rs_prev": 5
+   "rs_prev": 7
   },
   "ULTRACEMCO": {
    "sector": "Cement and Construction",
-   "ret3m": 10.03,
-   "rs": 70,
+   "ret3m": 5.76,
+   "rs": 65,
    "sector_rs": 85,
    "flag": null,
-   "rs_prev": 73
+   "rs_prev": 70
   },
   "UNIONBANK": {
    "sector": "Banking and Finance",
-   "ret3m": 16.96,
-   "rs": 84,
-   "sector_rs": 77,
+   "ret3m": 9.01,
+   "rs": 73,
+   "sector_rs": 65,
    "flag": null,
-   "rs_prev": 86
+   "rs_prev": 84
   },
   "UNITDSPR": {
    "sector": "Food, Beverages & Tobacco",
-   "ret3m": 4.67,
-   "rs": 59,
-   "sector_rs": 60,
+   "ret3m": -6.18,
+   "rs": 33,
+   "sector_rs": 40,
    "flag": null,
-   "rs_prev": 53
+   "rs_prev": 59
   },
   "UNOMINDA": {
    "sector": "Automobiles & Auto Components",
-   "ret3m": 7.24,
-   "rs": 64,
-   "sector_rs": 53,
+   "ret3m": 9.61,
+   "rs": 74,
+   "sector_rs": 57,
    "flag": null,
-   "rs_prev": 86
+   "rs_prev": 64
   },
   "UPL": {
    "sector": "Chemicals & Petrochemicals",
-   "ret3m": -13.42,
-   "rs": 18,
+   "ret3m": -11.99,
+   "rs": 23,
    "sector_rs": 26,
    "flag": null,
-   "rs_prev": 33
+   "rs_prev": 18
   },
   "VBL": {
    "sector": "Food, Beverages & Tobacco",
-   "ret3m": 3.33,
-   "rs": 54,
-   "sector_rs": 40,
+   "ret3m": -3.82,
+   "rs": 40,
+   "sector_rs": 60,
    "flag": null,
-   "rs_prev": 47
+   "rs_prev": 54
   },
   "VEDL": {
    "sector": "Metals & Mining",
-   "ret3m": -13.77,
-   "rs": 17,
-   "sector_rs": 21,
+   "ret3m": -16.65,
+   "rs": 13,
+   "sector_rs": 40,
    "flag": null,
    "rs_prev": 17
   },
   "VMM": {
    "sector": "Retailing",
-   "ret3m": -19.53,
+   "ret3m": -20.09,
    "rs": 8,
    "sector_rs": 17,
    "flag": null,
@@ -1853,43 +1853,43 @@
   },
   "VOLTAS": {
    "sector": "Consumer Durables",
-   "ret3m": 8.11,
-   "rs": 66,
-   "sector_rs": 92,
+   "ret3m": 0.65,
+   "rs": 54,
+   "sector_rs": 78,
    "flag": null,
-   "rs_prev": 62
+   "rs_prev": 66
   },
   "WAAREEENER": {
    "sector": "Consumer Durables",
-   "ret3m": -17.25,
-   "rs": 11,
-   "sector_rs": 22,
+   "ret3m": -22.89,
+   "rs": 5,
+   "sector_rs": 15,
    "flag": null,
-   "rs_prev": 25
+   "rs_prev": 11
   },
   "WIPRO": {
    "sector": "Software & Services",
-   "ret3m": 11.97,
-   "rs": 74,
-   "sector_rs": 61,
+   "ret3m": 11.04,
+   "rs": 78,
+   "sector_rs": 69,
    "flag": null,
-   "rs_prev": 85
+   "rs_prev": 74
   },
   "YESBANK": {
    "sector": "Banking and Finance",
-   "ret3m": -18.22,
-   "rs": 10,
-   "sector_rs": 5,
+   "ret3m": -12.49,
+   "rs": 21,
+   "sector_rs": 13,
    "flag": null,
-   "rs_prev": 3
+   "rs_prev": 10
   },
   "ZYDUSLIFE": {
    "sector": "Pharmaceuticals & Biotechnology",
-   "ret3m": 15.46,
-   "rs": 80,
-   "sector_rs": 46,
+   "ret3m": 8.83,
+   "rs": 72,
+   "sector_rs": 24,
    "flag": null,
-   "rs_prev": 76
+   "rs_prev": 80
   }
  }
 }

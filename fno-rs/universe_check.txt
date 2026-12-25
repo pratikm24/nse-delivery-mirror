@@ -1,1 +1,1 @@
-2026-12-18 ok: no change (218 stocks, expiry 2026-12-29)
+2026-12-26 FAILED: could not read Research 360's list (no expiry date returned a stock list (last error: HTTPError: HTTP Error 503: Service Temporarily Unavailable)); saved list used
