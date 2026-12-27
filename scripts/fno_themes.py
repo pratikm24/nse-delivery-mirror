@@ -27,7 +27,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from fno_rs import BASE, IST, ACTION_WORDS, fetch, fetch_corp_actions, months_back, parse_ex, percentiles  # noqa: E402
+from fno_rs import BASE, IST, ACTION_WORDS, fetch, file_is_for, fetch_corp_actions, months_back, parse_ex, percentiles  # noqa: E402
 
 DIR = pathlib.Path("fno-rs")
 CACHE = pathlib.Path(os.environ.get("THEMES_CACHE", "fno-rs-themes-cache")) / "history.json"
@@ -75,7 +75,7 @@ def load_history(wanted, today):
 
     def get(d):
         t = fetch(BASE + d.strftime("%d%m%Y") + ".csv")
-        return d, (parse_close_high(t, wanted) if t else None)
+        return d, (parse_close_high(t, wanted) if t and file_is_for(t, d) else None)   # holiday file -> skipped
 
     with ThreadPoolExecutor(max_workers=4) as ex:
         for d, got in ex.map(get, todo):

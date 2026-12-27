@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # latest main, not the commit from when the run was scheduled
 
       - uses: actions/setup-python@v5
         with:
@@ -36,13 +38,6 @@ jobs:
 
       - name: Commit results
         run: |
-          git config user.name  "fno-rs-bot"
-          git config user.email "fno-rs-bot@users.noreply.github.com"
-          git add fno-rs
-          if git diff --cached --quiet; then
-            echo "No change."
-          else
-            git commit -m "F&O RS: $(date -u +%Y-%m-%d) | $(cut -c1-200 fno-rs/universe_check.txt)"
-            git pull --rebase
-            git push
-          fi
+          bash scripts/commit_results.sh "F&O RS: $(date -u +%Y-%m-%d) | $(cut -c1-200 fno-rs/universe_check.txt)" \
+            fno-rs/universe.json fno-rs/universe_changes.json fno-rs/universe_check.txt \
+            fno-rs/closes.json fno-rs/corp_actions.json fno-rs/rs.json fno-rs/rs_pine.txt

@@ -21,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # latest main, not the commit from when the run was scheduled
 
       - uses: actions/setup-python@v5
         with:
@@ -41,13 +43,5 @@ jobs:
 
       - name: Commit results
         run: |
-          git config user.name  "fno-rs-bot"
-          git config user.email "fno-rs-bot@users.noreply.github.com"
-          git add fno-rs/themes.json fno-rs/themes_pine.txt fno-rs/FnO_RS.pine
-          if git diff --cached --quiet; then
-            echo "No change."
-          else
-            git commit -m "F&O themes: $(cut -d'|' -f1 fno-rs/themes_pine.txt)"
-            git pull --rebase
-            git push
-          fi
+          bash scripts/commit_results.sh "F&O themes: $(cut -d'|' -f1 fno-rs/themes_pine.txt)" \
+            fno-rs/themes.json fno-rs/themes_pine.txt

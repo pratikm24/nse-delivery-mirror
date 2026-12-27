@@ -57,6 +57,20 @@ def fetch(url, attempts=3, timeout=60):
     return None
 
 
+def file_is_for(text, d):
+    """False when NSE sent another day's file. On a market holiday NSE answers the request for that
+    day with the previous session's file; its DATE1 column shows the real date."""
+    lines = text.splitlines()
+    if len(lines) < 2:
+        return True
+    head = [h.strip().upper() for h in lines[0].split(",")]
+    if "DATE1" not in head:
+        return True
+    i = head.index("DATE1")
+    p = [x.strip() for x in lines[1].split(",")]
+    return len(p) > i and p[i].lower() == d.strftime("%d-%b-%Y").lower()
+
+
 def parse_closes(text, wanted):
     """{symbol: close} for EQ series rows of wanted symbols."""
     lines = text.splitlines()
@@ -166,6 +180,9 @@ def main():
         key = d.isoformat()
         if d.weekday() < 5 and key not in closes:
             text = fetch(BASE + d.strftime("%d%m%Y") + ".csv")
+            if text and not file_is_for(text, d):
+                print(f"{key}: holiday (NSE sent another day's file); skipped")
+                text = None
             if text:
                 got = parse_closes(text, wanted)
                 if got and len(got) > 0.5 * len(wanted):
