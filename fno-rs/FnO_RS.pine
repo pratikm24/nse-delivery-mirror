@@ -107,13 +107,15 @@ var float relPts = na
 if barstate.islast and isIndiaStock and showRelInput
     capCr := syminfo.shares_outstanding_total * close / 10000000.0
     benchSym := na(capCr) ? "" : capCr >= largeMinCrInput ? idxLargeInput : capCr >= midMinCrInput ? idxMidInput : idxSmallInput
-// Latest prices come from the chart's own last bar (stock) and the index on the same chart timeframe, so both are the latest close on any timeframe.
+// Latest prices: the chart's own last bar (stock) and the index's latest daily close, so both are the latest close on any timeframe.
+// lookahead_off on idxNow: from a weekly chart a daily request with lookahead_on returns the week's FIRST day.
+// All requests use "1D": the Pine Screener only accepts the timeframe codes "1".."240", "1D", "1W", "1M" (not "D" or "W").
 // The 3-month-ago closes come from daily data, so they do not depend on the chart timeframe. Requests sit at the top level so they run on every bar
 // (the index symbol is only filled in on the last bar).
 string idxReqSym = benchSym == "" ? syminfo.tickerid : benchSym
-float idxNow = request.security(idxReqSym, timeframe.period, close, lookahead = barmerge.lookahead_on, ignore_invalid_symbol = true, calc_bars_count = 300)
-float stkRef = request.security(syminfo.tickerid, "D", ta.valuewhen(time <= refT, close, 0), lookahead = barmerge.lookahead_on, ignore_invalid_symbol = true, calc_bars_count = 300)
-float idxRef = request.security(idxReqSym, "D", ta.valuewhen(time <= refT, close, 0), lookahead = barmerge.lookahead_on, ignore_invalid_symbol = true, calc_bars_count = 300)
+float idxNow = request.security(idxReqSym, "1D", close, lookahead = barmerge.lookahead_off, ignore_invalid_symbol = true, calc_bars_count = 300)
+float stkRef = request.security(syminfo.tickerid, "1D", ta.valuewhen(time <= refT, close, 0), lookahead = barmerge.lookahead_on, ignore_invalid_symbol = true, calc_bars_count = 300)
+float idxRef = request.security(idxReqSym, "1D", ta.valuewhen(time <= refT, close, 0), lookahead = barmerge.lookahead_on, ignore_invalid_symbol = true, calc_bars_count = 300)
 if barstate.islast and benchSym != ""
     stkRet := (close / stkRef - 1) * 100
     idxRet := (idxNow / idxRef - 1) * 100
