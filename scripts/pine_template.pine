@@ -102,7 +102,12 @@ int refT = timestamp("Asia/Kolkata", year(timenow, "Asia/Kolkata"), month(timeno
 // Worked out on EVERY bar (not only the last one): the Pine Screener reads the last finished bar, so a value
 // set only on the chart's last bar showed as blank there whenever a bar was still forming.
 // Index choice uses the market cap at each bar's close (shares outstanding x close).
-float capCr = isIndiaStock and showRelInput ? syminfo.shares_outstanding_total * close / 10000000.0 : na
+// The Pine Screener leaves syminfo.shares_outstanding_total blank, so the share count falls back to TradingView's
+// financial data (same figure on charts; checked on INDHOTEL: 1,423,430,000 vs 1,423,432,227). This is the script's
+// 5th request.*() call, the most the screener allows.
+float finShares = request.financial(syminfo.tickerid, "TOTAL_SHARES_OUTSTANDING", "FQ", ignore_invalid_symbol = true)
+float sharesOut = na(syminfo.shares_outstanding_total) ? finShares : syminfo.shares_outstanding_total
+float capCr = isIndiaStock and showRelInput ? sharesOut * close / 10000000.0 : na
 string benchSym = na(capCr) ? "" : capCr >= largeMinCrInput ? idxLargeInput : capCr >= midMinCrInput ? idxMidInput : idxSmallInput
 // Latest prices: the bar's own close (stock) and the index's daily close, so both are the latest close on any timeframe.
 // lookahead_off on idxNow: from a weekly chart a daily request with lookahead_on returns the week's FIRST day.
