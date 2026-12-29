@@ -21,7 +21,7 @@ indicator("India FnO Badge + RS", shorttitle = "FnO RS", overlay = true, dynamic
 // PINE SCREENER: the script outputs plots (RS now, RS last week, RS change, sector RS now/last week/change)
 // so it can be used as a screener filter. Plots are hidden from the chart pane (Data Window / status line only).
 //
-// Generated 2026-12-29 | 3M data as of 2026-12-24 (previous week: 2026-12-17)
+// Generated 2026-12-30 | 3M data as of 2026-12-24 (previous week: 2026-12-17)
 
 f_ist(int t) =>
     na(t) ? "n/a" : str.format_time(t, "dd MMM yyyy", "Asia/Kolkata")
@@ -205,15 +205,15 @@ string SEC_MEMBERS =
 string FNO_CHANGES =
      "+ACUTAAS|2026-12-06,+APARINDS|2026-12-06,-IEX|2026-12-06,-IREDA|2026-12-06"
 // Strong themes, written by the daily job: Group:rankNow>rank5ago:above50Now>5ago>2ago:nearHighNow>5ago>2ago:medianRS:stocks
-string TH_ASOF = "2026-12-28"
-string TH_D5 = "2026-12-18"
-string TH_D2 = "2026-12-23"
+string TH_ASOF = "2026-12-29"
+string TH_D5 = "2026-12-21"
+string TH_D2 = "2026-12-24"
 string TH_HIGHW = "26"
 string TH_RANKBY = "median 3M RS"
 int TH_GROUPS = 23
 string TH_DATA =
-     "Pharmaceuticals & Biotechnology:1>1:93>100>93:93>100>93:78:14;Realty:2>2:67>100>100:33>50>50:70:6;Fertilizers:3>4:100>100>100:100>100>100:68:1;Software & Services:4>3:20>53>40:27>40>40:67:15;Healthcare:5>6:75>75>75:75>100>75:66:4;Automobiles & Auto Components:6>5:56>62>56:56>62>62:62:16;Transportation:7>13:20>40>40:40>60>40:59:5;Diversified:8>12:100>100>100:50>50>50:58:2;Banking and Finance:9>7:56>68>54:48>62>52:57:50;Hotels Restaurants & Tourism:10>9:50>100>50:50>50>50:53:2;Oil & Gas:11>11:43>43>43:43>57>43:52:7;Telecom Services:12>16:0>0>0:0>33>33:47:3;Textiles Apparels & Accessories:13>17:67>67>67:67>33>67:44:3;Cement and Construction:14>20:25>38>25:38>38>38:42:8;Chemicals & Petrochemicals:15>10:40>60>40:40>40>40:41:5;General Industrials:16>19:61>61>61:33>33>33:41:18;Utilities:17>18:40>60>40:20>30>20:40:10;Food, Beverages & Tobacco:18>8:33>67>33:33>50>33:36:6;FMCG:19>15:38>75>38:25>25" +
-     ">25:36:8;Retailing:20>14:71>86>71:43>43>43:26:7;Consumer Durables:21>21:27>53>33:0>13>7:25:15;Metals & Mining:22>22:18>27>18:18>18>18:14:11;Commercial Services & Supplies:23>23:0>0>0:0>0>0:6:1"
+     "Fertilizers:1>4:100>100>100:100>100>100:77:1;Software & Services:2>3:20>53>27:27>47>27:75:15;Pharmaceuticals & Biotechnology:3>1:93>93>93:93>86>86:72:14;Realty:4>2:67>100>67:33>50>17:71:6;Healthcare:5>7:75>75>75:75>75>75:68:4;Automobiles & Auto Components:6>5:56>56>56:50>62>56:62:16;Diversified:7>12:100>100>100:50>50>50:58:2;Banking and Finance:8>8:54>52>50:44>46>50:57:50;Hotels Restaurants & Tourism:9>6:50>100>50:50>50>50:54:2;Oil & Gas:10>13:43>43>43:43>57>43:51:7;Textiles Apparels & Accessories:11>16:67>67>67:67>67>67:48:3;Chemicals & Petrochemicals:12>10:40>60>40:40>40>40:46:5;Transportation:13>9:20>40>20:40>40>40:43:5;Cement and Construction:14>18:25>25>25:38>38>38:42:8;General Industrials:15>17:50>67>56:33>33>28:40:18;Telecom Services:16>14:0>0>0:0>33>0:38:3;FMCG:17>15:38>50>38:25>25>25:37:8;Utilities:18>19:20>40>30:20>30>20:36:10;Food, Beverages & Tobacco:19>11:17>50>33:33>33>33:3" +
+     "5:6;Consumer Durables:20>21:20>47>13:0>13>7:31:15;Retailing:21>20:57>86>71:43>43>43:24:7;Metals & Mining:22>22:9>18>18:18>18>18:14:11;Commercial Services & Supplies:23>23:0>0>0:0>0>0:3:1"
 
 f_rs(string code) =>
     string hay = "," + RS_DATA
