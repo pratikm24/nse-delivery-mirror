@@ -10,5 +10,22 @@
    "IREDA": "Banking and Finance"
   },
   "sector_moved": {}
+ },
+ {
+  "date": "2027-01-02",
+  "added": {
+   "CUPID": "FMCG",
+   "GROWW": "Banking and Finance",
+   "HBLENGINE": "Consumer Durables",
+   "LENSKART": "Textiles Apparels & Accessories",
+   "LLOYDSME": "Metals & Mining",
+   "TDPOWERSYS": "General Industrials",
+   "WOCKPHARMA": "Pharmaceuticals & Biotechnology"
+  },
+  "removed": {
+   "GODFRYPHLP": "Food, Beverages & Tobacco",
+   "INOXWIND": "General Industrials"
+  },
+  "sector_moved": {}
  }
 ]

@@ -1,1 +1,1 @@
-2026-12-26 FAILED: could not read Research 360's list (no expiry date returned a stock list (last error: HTTPError: HTTP Error 503: Service Temporarily Unavailable)); saved list used
+2027-01-02 changed: +CUPID (FMCG), +GROWW (Banking and Finance), +HBLENGINE (Consumer Durables), +LENSKART (Textiles Apparels & Accessories), +LLOYDSME (Metals & Mining), +TDPOWERSYS (General Industrials), +WOCKPHARMA (Pharmaceuticals & Biotechnology), -GODFRYPHLP, -INOXWIND

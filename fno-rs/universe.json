@@ -1,6 +1,6 @@
 {
  "source": "https://www.research360.in/future-and-options/sector-analysis (data call: api/fno/future-listing)",
- "as_of": "2026-12-06",
+ "as_of": "2027-01-02",
  "sectors": {
   "General Industrials": [
    "BHEL",
@@ -13,14 +13,14 @@
    "POWERINDIA",
    "CUMMINSIND",
    "ABB",
-   "INOXWIND",
    "BEL",
    "CGPOWER",
    "HAL",
    "BHARATFORG",
    "MAZDOCK",
    "SUZLON",
-   "SOLARINDS"
+   "SOLARINDS",
+   "TDPOWERSYS"
   ],
   "Banking and Finance": [
    "360ONE",
@@ -73,7 +73,8 @@
    "BANDHANBNK",
    "MANAPPURAM",
    "LICHSGFIN",
-   "UJJIVANSFB"
+   "UJJIVANSFB",
+   "GROWW"
   ],
   "Cement and Construction": [
    "AMBUJACEM",
@@ -101,7 +102,8 @@
    "NESTLEIND",
    "BRITANNIA",
    "PATANJALI",
-   "HINDUNILVR"
+   "HINDUNILVR",
+   "CUPID"
   ],
   "Consumer Durables": [
    "BLUESTARCO",
@@ -118,7 +120,8 @@
    "HAVELLS",
    "POLYCAB",
    "WAAREEENER",
-   "APARINDS"
+   "APARINDS",
+   "HBLENGINE"
   ],
   "Software & Services": [
    "INFY",
@@ -187,7 +190,8 @@
    "NMDC",
    "APLAPOLLO",
    "NATIONALUM",
-   "HINDALCO"
+   "HINDALCO",
+   "LLOYDSME"
   ],
   "Retailing": [
    "NYKAA",
@@ -234,12 +238,14 @@
    "DRREDDY",
    "DIVISLAB",
    "GLENMARK",
-   "ACUTAAS"
+   "ACUTAAS",
+   "WOCKPHARMA"
   ],
   "Textiles Apparels & Accessories": [
    "PAGEIND",
    "TITAN",
-   "KALYANKJIL"
+   "KALYANKJIL",
+   "LENSKART"
   ],
   "Hotels Restaurants & Tourism": [
    "JUBLFOOD",
@@ -257,8 +263,7 @@
    "ITC",
    "RADICO",
    "VBL",
-   "TATACONSUM",
-   "GODFRYPHLP"
+   "TATACONSUM"
   ],
   "Commercial Services & Supplies": [
    "ADANIENT"
