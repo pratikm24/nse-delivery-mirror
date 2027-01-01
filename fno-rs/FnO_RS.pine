@@ -205,15 +205,15 @@ string SEC_MEMBERS =
 string FNO_CHANGES =
      "+ACUTAAS|2026-12-06,+APARINDS|2026-12-06,-IEX|2026-12-06,-IREDA|2026-12-06,+CUPID|2027-01-02,+GROWW|2027-01-02,+HBLENGINE|2027-01-02,+LENSKART|2027-01-02,+LLOYDSME|2027-01-02,+TDPOWERSYS|2027-01-02,+WOCKPHARMA|2027-01-02,-GODFRYPHLP|2027-01-02,-INOXWIND|2027-01-02"
 // Strong themes, written by the daily job: Group:rankNow>rank5ago:above50Now>5ago>2ago:nearHighNow>5ago>2ago:medianRS:stocks
-string TH_ASOF = "2026-12-31"
-string TH_D5 = "2026-12-23"
-string TH_D2 = "2026-12-29"
+string TH_ASOF = "2027-01-01"
+string TH_D5 = "2026-12-24"
+string TH_D2 = "2026-12-30"
 string TH_HIGHW = "26"
 string TH_RANKBY = "median 3M RS"
 int TH_GROUPS = 23
 string TH_DATA =
-     "Healthcare:1>6:75>75>75:75>75>75:82:4;Software & Services:2>3:40>40>20:33>40>27:77:15;Pharmaceuticals & Biotechnology:3>1:93>93>93:93>93>93:74:14;Fertilizers:4>5:100>100>100:100>100>100:72:1;Realty:5>2:67>100>67:50>50>33:70:6;Automobiles & Auto Components:6>4:56>56>56:50>62>50:60:16;Diversified:7>11:100>100>100:50>50>50:60:2;Banking and Finance:8>9:48>54>54:48>52>44:58:50;Hotels Restaurants & Tourism:9>7:50>50>50:50>50>50:56:2;Oil & Gas:10>12:43>43>43:43>43>43:53:7;Transportation:11>8:20>40>20:40>40>40:52:5;Textiles Apparels & Accessories:12>10:67>67>67:67>67>67:51:3;Chemicals & Petrochemicals:13>13:40>40>40:40>40>40:43:5;Food, Beverages & Tobacco:14>15:17>33>17:50>33>33:41:6;Utilities:15>18:30>40>20:20>20>20:38:10;FMCG:16>14:38>38>38:25>25>25:38:8;Cement and Construction:17>19:25>25>25:25>38>38:36:8;Telecom Services:18>16:0>0>0:33>33>0:33:3;General Industrials:19>17:56>61>50:33>33>33:32" +
-     ":18;Retailing:20>21:71>71>57:43>43>43:30:7;Consumer Durables:21>20:13>33>20:7>7>0:24:15;Metals & Mining:22>22:0>18>9:18>18>18:18:11;Commercial Services & Supplies:23>23:0>0>0:0>0>0:4:1"
+     "Healthcare:1>6:75>75>75:75>75>75:79:4;Pharmaceuticals & Biotechnology:2>1:93>93>93:86>86>79:74:14;Software & Services:3>3:27>27>20:27>27>27:73:15;Realty:4>2:67>67>50:50>17>50:70:6;Automobiles & Auto Components:5>5:56>56>50:50>56>50:70:16;Fertilizers:6>4:100>100>100:100>100>100:68:1;Diversified:7>8:50>100>50:50>50>50:59:2;Banking and Finance:8>7:47>50>48:46>50>48:58:50;Oil & Gas:9>10:43>43>43:43>43>43:55:7;Hotels Restaurants & Tourism:10>9:50>50>50:50>50>50:54:2;Textiles Apparels & Accessories:11>12:67>67>67:67>67>67:54:3;Transportation:12>11:0>20>20:40>40>40:53:5;Food, Beverages & Tobacco:13>14:20>40>20:40>40>40:45:5;Chemicals & Petrochemicals:14>16:40>40>40:40>40>40:43:5;FMCG:15>17:38>38>38:25>25>25:40:8;Utilities:16>19:20>30>30:20>20>20:40:10;Cement and Construction:17>18:25>25>25:25>38>38:38:8;General Industrials:18>15:53>59>35:35>29>29:35:17;Retailing:19>13:57>71>71:43>43>43:30:7;Tel" +
+     "ecom Services:20>20:0>0>0:33>0>33:28:3;Consumer Durables:21>21:13>13>13:0>7>7:25:15;Metals & Mining:22>22:0>18>0:18>18>9:17:11;Commercial Services & Supplies:23>23:0>0>0:0>0>0:5:1"
 
 f_rs(string code) =>
     string hay = "," + RS_DATA
